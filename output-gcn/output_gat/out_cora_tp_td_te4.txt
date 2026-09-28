@@ -1,0 +1,936 @@
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+algorithm	:	GATDoubleDecouplePipelineTensor
+vertices	:	2708
+epochs		:	201
+layers		:	1433-128-128-128-2
+fanout		:	
+batch_size		:	0
+edge_file	:	./nts_data/reorder/cora-4part/reorder.edge.self
+feature_file	:	./nts_data/cora.featuretable
+label_file	:	./nts_data/cora.labeltable
+mask_file	:	./nts_data/cora.mask
+proc_overlap	:	0
+proc_local	:	0
+proc_cuda	:	0
+proc_rep	:	0
+lock_free	:	1
+optim_kernel	:	0
+learn_rate	:	0.015
+weight_decay	:	0.0005
+decay_rate	:	0.97
+decay_epoch	:	100
+drop_rate	:	0.5
+------------------input info--------------
+2026-04-28 10:11:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:100:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - gpu num: 2
+2026-04-28 10:11:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:106:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - if resourse_decoupled: 1
+2026-04-28 10:11:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:113:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - pipeline num: 4
+NeutronStar::Preprocessing[Generate Full Replicated Graph Topo]
+------------------finish graph preprocessing--------------
+
+read_finish
+edge file path : ./nts_data/reorder/cora-4part/reorder.edge.self
+split path : ./nts_data/reorder/cora-4part/split_edge/partition.info
+ lalalal 0 680
+ lalalal 1 679
+ lalalal 2 673
+ lalalal 3 676
+vtx size : 4
+partition offset : 0 680 1359 2032 2708
+-------------------------------------chunk id : 0  
+		  owned edges:3403, owned vertices:680
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 1  
+		  owned edges:3409, owned vertices:679
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 2  
+		  owned edges:3391, owned vertices:673
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 3  
+		  owned edges:3363, owned vertices:676
+finish generate partition subgraphs
+finish partition to chunks
+2026-04-28 10:11:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:630:run_decoupled_version] INFO  - GNNmini::[decoupled.GPU.APPNPimpl] running [201] Epoches
+
+pip_time0:1.21383
+pip_time1:0.00539589
+pip_time2:0.00557995
+pip_time3:0.00541782
+pip_time0:0.00564313
+pip_time1:0.00511312
+pip_time2:0.00558496
+pip_time3:0.00527501
+pip_time0:0.00537491
+pip_time1:0.00528407
+pip_time2:0.00698614
+pip_time3:0.006428
+pip_time0:0.00790691
+pip_time1:0.010582
+pip_time2:0.00554204
+pip_time3:0.00531697
+pip_time0:0.00524092
+pip_time1:0.00535583
+pip_time2:0.00532794
+pip_time3:0.00527906
+pip_time0:0.00518703
+pip_time1:0.00528502
+pip_time2:0.00546694
+pip_time3:0.00520515
+pip_time0:0.00514197
+pip_time1:0.00533104
+pip_time2:0.00530005
+pip_time3:0.00524116
+pip_time0:0.00553107
+pip_time1:0.00533891
+pip_time2:0.00495315
+pip_time3:0.00484395
+pip_time0:0.00471187
+pip_time1:0.00703788
+pip_time2:0.00852799
+pip_time3:0.011306
+pip_time0:0.0052371
+pip_time1:0.00468707
+pip_time2:0.00489998
+pip_time3:0.00487781
+pip_time0:0.004807
+pip_time1:0.00476503
+pip_time2:0.00501394
+pip_time3:0.00468206
+pip_time0:0.00472617
+pip_time1:0.00466394
+pip_time2:0.00500607
+pip_time3:0.004776
+pip_time0:0.00494289
+pip_time1:0.00471687
+pip_time2:0.00492597
+pip_time3:0.00488019
+pip_time0:0.0046649
+pip_time1:0.00481987
+pip_time2:0.00506806
+pip_time3:0.00487709
+pip_time0:0.00578094
+pip_time1:0.00476098
+pip_time2:0.00715995
+pip_time3:0.00884104
+pip_time0:0.00493622
+pip_time1:0.00674891
+pip_time2:0.0051291
+pip_time3:0.00498009
+pip_time0:0.00470304
+pip_time1:0.00481892
+pip_time2:0.00517583
+pip_time3:0.00471401
+pip_time0:0.00482178
+pip_time1:0.00468206
+pip_time2:0.004812
+pip_time3:0.00479198
+pip_time0:0.00479603
+pip_time1:0.00483108
+pip_time2:0.00483584
+pip_time3:0.00481391
+pip_time0:0.004704
+pip_time1:0.00481606
+pip_time2:0.00530505
+pip_time3:0.0049839
+pip_time0:0.00543404
+pip_time1:0.0149732
+pip_time2:0.00532603
+pip_time3:0.00509596
+pip_time0:0.00485492
+pip_time1:0.00474501
+pip_time2:0.004951
+pip_time3:0.00493097
+pip_time0:0.00488091
+pip_time1:0.00475097
+pip_time2:0.005054
+pip_time3:0.00482416
+pip_time0:0.00486088
+pip_time1:0.004704
+pip_time2:0.00500512
+pip_time3:0.00489593
+pip_time0:0.00469303
+pip_time1:0.00480199
+pip_time2:0.00485301
+pip_time3:0.00475597
+pip_time0:0.00475287
+pip_time1:0.00471091
+pip_time2:0.00494885
+pip_time3:0.01559
+pip_time0:0.00503182
+pip_time1:0.00475311
+pip_time2:0.00505018
+pip_time3:0.004843
+pip_time0:0.00489211
+pip_time1:0.00473714
+pip_time2:0.00502801
+pip_time3:0.00482392
+pip_time0:0.00477409
+pip_time1:0.00475597
+pip_time2:0.00490594
+pip_time3:0.00487399
+pip_time0:0.00468493
+pip_time1:0.00471091
+pip_time2:0.00477481
+pip_time3:0.00488997
+pip_time0:0.00466108
+pip_time1:0.00479698
+pip_time2:0.00499105
+pip_time3:0.0047071
+pip_time0:0.00481606
+pip_time1:0.00482702
+pip_time2:0.00487208
+pip_time3:0.00486302
+pip_time0:0.00476503
+pip_time1:0.00480199
+pip_time2:0.00525284
+pip_time3:0.00477004
+pip_time0:0.00493002
+pip_time1:0.00475121
+pip_time2:0.00499511
+pip_time3:0.00483108
+pip_time0:0.00483799
+pip_time1:0.00478077
+pip_time2:0.00501609
+pip_time3:0.00472093
+pip_time0:0.00468898
+pip_time1:0.00474
+pip_time2:0.00497413
+pip_time3:0.00478411
+pip_time0:0.00469208
+pip_time1:0.00470614
+pip_time2:0.0048871
+pip_time3:0.00484204
+pip_time0:0.00489402
+pip_time1:0.00482607
+pip_time2:0.00501513
+pip_time3:0.00492406
+pip_time0:0.00469398
+pip_time1:0.00480795
+pip_time2:0.00492406
+pip_time3:0.00492382
+pip_time0:0.00475883
+pip_time1:0.00479794
+pip_time2:0.00496697
+pip_time3:0.00492001
+pip_time0:0.00467587
+pip_time1:0.00467205
+pip_time2:0.00493312
+pip_time3:0.00483203
+pip_time0:0.00473094
+pip_time1:0.00470304
+pip_time2:0.00497913
+pip_time3:0.00475597
+pip_time0:0.00475097
+pip_time1:0.00470996
+pip_time2:0.00505805
+pip_time3:0.0047698
+pip_time0:0.00475383
+pip_time1:0.00471997
+pip_time2:0.00500011
+pip_time3:0.00475597
+pip_time0:0.0048759
+pip_time1:0.00483584
+pip_time2:0.00529289
+pip_time3:0.00492501
+pip_time0:0.00479412
+pip_time1:0.00480819
+pip_time2:0.00501513
+pip_time3:0.00474811
+pip_time0:0.00470304
+pip_time1:0.00475097
+pip_time2:0.005126
+pip_time3:0.00487804
+pip_time0:0.0049839
+pip_time1:0.00491095
+pip_time2:0.004987
+pip_time3:0.00475597
+pip_time0:0.00462699
+pip_time1:0.00487709
+pip_time2:0.00496387
+pip_time3:0.00470495
+pip_time0:0.00478101
+pip_time1:0.00474501
+pip_time2:0.00503397
+pip_time3:0.00477195
+pip_time0:0.00483298
+pip_time1:0.00472999
+pip_time2:0.0050292
+pip_time3:0.00902414
+pip_time0:0.00841689
+pip_time1:0.00968289
+pip_time2:0.00505424
+pip_time3:0.00491714
+pip_time0:0.00487804
+pip_time1:0.00474095
+pip_time2:0.00501204
+pip_time3:0.00493407
+pip_time0:0.00471902
+pip_time1:0.00481391
+pip_time2:0.00493693
+pip_time3:0.00484705
+pip_time0:0.00471401
+pip_time1:0.0048151
+pip_time2:0.00489402
+pip_time3:0.00485611
+pip_time0:0.00474095
+pip_time1:0.00469089
+pip_time2:0.00488901
+pip_time3:0.00475597
+pip_time0:0.00474882
+pip_time1:0.00475502
+pip_time2:0.00490499
+pip_time3:0.00699997
+pip_time0:0.00848603
+pip_time1:0.010798
+pip_time2:0.00531292
+pip_time3:0.00490713
+pip_time0:0.00489306
+pip_time1:0.00480485
+pip_time2:0.00483489
+pip_time3:0.00501394
+pip_time0:0.00478697
+pip_time1:0.00469518
+pip_time2:0.00489616
+pip_time3:0.00489116
+pip_time0:0.00479507
+pip_time1:0.00465918
+pip_time2:0.00493312
+pip_time3:0.00489211
+pip_time0:0.00482988
+pip_time1:0.0048151
+pip_time2:0.00485492
+pip_time3:0.00489306
+pip_time0:0.00476193
+pip_time1:0.004668
+pip_time2:0.00657916
+pip_time3:0.00503302
+pip_time0:0.00799417
+pip_time1:0.00594115
+pip_time2:0.00507092
+pip_time3:0.00474095
+pip_time0:0.00469208
+pip_time1:0.00469112
+pip_time2:0.00504684
+pip_time3:0.00494695
+pip_time0:0.00480986
+pip_time1:0.00466084
+pip_time2:0.00498104
+pip_time3:0.00478506
+pip_time0:0.00478411
+pip_time1:0.00462699
+pip_time2:0.00475001
+pip_time3:0.00482106
+pip_time0:0.00468612
+pip_time1:0.00486493
+pip_time2:0.00489211
+pip_time3:0.00477886
+pip_time0:0.00472689
+pip_time1:0.00535488
+pip_time2:0.00627184
+pip_time3:0.00510693
+pip_time0:0.00897598
+pip_time1:0.0063858
+pip_time2:0.00496721
+pip_time3:0.00479603
+pip_time0:0.00465417
+pip_time1:0.00476408
+pip_time2:0.00490808
+pip_time3:0.00477695
+pip_time0:0.00484991
+pip_time1:0.00465488
+pip_time2:0.00498891
+pip_time3:0.00481391
+pip_time0:0.00469017
+pip_time1:0.00466013
+pip_time2:0.00487399
+pip_time3:0.00491381
+pip_time0:0.00467491
+pip_time1:0.00477219
+pip_time2:0.00506496
+pip_time3:0.00483298
+pip_time0:0.00464797
+pip_time1:0.00467491
+pip_time2:0.00513601
+pip_time3:0.014102
+pip_time0:0.00517702
+pip_time1:0.00479317
+pip_time2:0.00495815
+pip_time3:0.00478411
+pip_time0:0.00463605
+pip_time1:0.00473881
+pip_time2:0.0049479
+pip_time3:0.00472784
+pip_time0:0.00471282
+pip_time1:0.004776
+pip_time2:0.00496602
+pip_time3:0.00471401
+pip_time0:0.00475788
+pip_time1:0.00466394
+pip_time2:0.00514293
+pip_time3:0.00475407
+pip_time0:0.00463414
+pip_time1:0.00478101
+pip_time2:0.00497198
+pip_time3:0.00473309
+pip_time0:0.00464988
+pip_time1:0.00481796
+pip_time2:0.00496793
+pip_time3:0.00481009
+pip_time0:0.00465608
+pip_time1:0.00482106
+pip_time2:0.00479317
+pip_time3:0.00480413
+pip_time0:0.00466585
+pip_time1:0.00478792
+pip_time2:0.00492787
+pip_time3:0.00480509
+pip_time0:0.00467587
+pip_time1:0.00475287
+pip_time2:0.00488496
+pip_time3:0.00486994
+pip_time0:0.00467706
+pip_time1:0.00465703
+pip_time2:0.00491881
+pip_time3:0.0051651
+pip_time0:0.00472498
+pip_time1:0.0046742
+pip_time2:0.00484896
+pip_time3:0.00486302
+pip_time0:0.00468397
+pip_time1:0.00464392
+pip_time2:0.00486088
+pip_time3:0.00474501
+pip_time0:0.004776
+pip_time1:0.00473905
+pip_time2:0.00485206
+pip_time3:0.00478482
+pip_time0:0.00466394
+pip_time1:0.00481391
+pip_time2:0.00494099
+pip_time3:0.00488114
+pip_time0:0.00467086
+pip_time1:0.00480103
+pip_time2:0.00494409
+pip_time3:0.00479317
+pip_time0:0.004565
+pip_time1:0.00477099
+pip_time2:0.00483394
+pip_time3:0.00481892
+pip_time0:0.00477481
+pip_time1:0.00471091
+pip_time2:0.00492382
+pip_time3:0.00469899
+pip_time0:0.00533485
+pip_time1:0.00708914
+pip_time2:0.00626898
+pip_time3:0.00520301
+pip_time0:0.0047009
+pip_time1:0.00486898
+pip_time2:0.00479317
+pip_time3:0.00473094
+pip_time0:0.00477505
+pip_time1:0.00484419
+pip_time2:0.00481486
+pip_time3:0.00485706
+pip_time0:0.00465202
+pip_time1:0.00468206
+pip_time2:0.00478792
+pip_time3:0.00479484
+pip_time0:0.00459385
+pip_time1:0.00464702
+pip_time2:0.00493908
+pip_time3:0.00469804
+pip_time0:0.00483298
+pip_time1:0.00461507
+pip_time2:0.00472784
+pip_time3:0.00481606
+pip_time0:0.00464582
+pip_time1:0.00461721
+pip_time2:0.004884
+pip_time3:0.00476384
+pip_time0:0.00472903
+pip_time1:0.00459599
+pip_time2:0.004915
+pip_time3:0.00591493
+pip_time0:0.00652409
+pip_time1:0.00736308
+pip_time2:0.00940084
+pip_time3:0.00479698
+pip_time0:0.00478101
+pip_time1:0.00467491
+pip_time2:0.00502586
+pip_time3:0.00469804
+pip_time0:0.00478601
+pip_time1:0.004632
+pip_time2:0.00495696
+pip_time3:0.00487995
+pip_time0:0.0047648
+pip_time1:0.00471592
+pip_time2:0.00495315
+pip_time3:0.00472188
+pip_time0:0.00481701
+pip_time1:0.00478292
+pip_time2:0.00481796
+pip_time3:0.00471616
+pip_time0:0.00475597
+pip_time1:0.00467896
+pip_time2:0.00486398
+pip_time3:0.0074141
+pip_time0:0.00819111
+pip_time1:0.010484
+pip_time2:0.00507998
+pip_time3:0.00483799
+pip_time0:0.00480604
+pip_time1:0.00462508
+pip_time2:0.00555396
+pip_time3:0.00876117
+pip_time0:0.00580406
+pip_time1:0.0046339
+pip_time2:0.0049901
+pip_time3:0.00474811
+pip_time0:0.00477695
+pip_time1:0.00471902
+pip_time2:0.00499606
+pip_time3:0.00465298
+pip_time0:0.00466108
+pip_time1:0.00485992
+pip_time2:0.0051918
+pip_time3:0.00483394
+pip_time0:0.0046289
+pip_time1:0.00608206
+pip_time2:0.00500298
+pip_time3:0.00803304
+pip_time0:0.00608802
+pip_time1:0.00484109
+pip_time2:0.00485802
+pip_time3:0.00486708
+pip_time0:0.00461602
+pip_time1:0.00482202
+pip_time2:0.00491285
+pip_time3:0.00483608
+pip_time0:0.00466204
+pip_time1:0.0047071
+pip_time2:0.00478101
+pip_time3:0.00479102
+pip_time0:0.00487399
+pip_time1:0.00465894
+pip_time2:0.00483322
+pip_time3:0.00474596
+pip_time0:0.00458097
+pip_time1:0.00467396
+pip_time2:0.00482702
+pip_time3:0.004776
+pip_time0:0.00462317
+pip_time1:0.00483394
+pip_time2:0.00630212
+pip_time3:0.0083909
+pip_time0:0.00818801
+pip_time1:0.00465894
+pip_time2:0.00483608
+pip_time3:0.00480223
+pip_time0:0.00483704
+pip_time1:0.00468111
+pip_time2:0.00486493
+pip_time3:0.00468802
+pip_time0:0.00471997
+pip_time1:0.00463104
+pip_time2:0.0048039
+pip_time3:0.00474405
+pip_time0:0.004637
+pip_time1:0.00462604
+pip_time2:0.00493908
+pip_time3:0.00481081
+pip_time0:0.00469089
+pip_time1:0.00465798
+pip_time2:0.00495601
+pip_time3:0.004812
+pip_time0:0.00464392
+pip_time1:0.00462413
+pip_time2:0.016046
+pip_time3:0.00553703
+pip_time0:0.0048461
+pip_time1:0.00462604
+pip_time2:0.00499797
+pip_time3:0.00476503
+pip_time0:0.00472021
+pip_time1:0.00465798
+pip_time2:0.00493693
+pip_time3:0.00475001
+pip_time0:0.00462294
+pip_time1:0.00465703
+pip_time2:0.00498104
+pip_time3:0.00469398
+pip_time0:0.00469899
+pip_time1:0.00483394
+pip_time2:0.00490284
+pip_time3:0.00481009
+pip_time0:0.00472713
+pip_time1:0.00481606
+pip_time2:0.00483489
+pip_time3:0.00481892
+pip_time0:0.00471187
+pip_time1:0.00487185
+pip_time2:0.00484991
+pip_time3:0.00469995
+pip_time0:0.00468898
+pip_time1:0.00477314
+pip_time2:0.00478292
+pip_time3:0.0047071
+pip_time0:0.00476313
+pip_time1:0.00470495
+pip_time2:0.00490093
+pip_time3:0.00486302
+pip_time0:0.00479507
+pip_time1:0.00465608
+pip_time2:0.0049119
+pip_time3:0.00483799
+pip_time0:0.00459599
+pip_time1:0.00460696
+pip_time2:0.00489092
+pip_time3:0.00470304
+pip_time0:0.00471115
+pip_time1:0.00461793
+pip_time2:0.00505209
+pip_time3:0.00467801
+pip_time0:0.00478911
+pip_time1:0.00458789
+pip_time2:0.00492001
+pip_time3:0.00468993
+pip_time0:0.00475597
+pip_time1:0.00464106
+pip_time2:0.00489402
+pip_time3:0.00503302
+pip_time0:0.00474191
+pip_time1:0.00462699
+pip_time2:0.00490308
+pip_time3:0.00466895
+pip_time0:0.00474811
+pip_time1:0.00464296
+pip_time2:0.00490808
+pip_time3:0.00481296
+pip_time0:0.00461793
+pip_time1:0.00462604
+pip_time2:0.00498605
+pip_time3:0.00468612
+pip_time0:0.00486088
+pip_time1:0.00461411
+pip_time2:0.00490713
+pip_time3:0.00472498
+pip_time0:0.00463104
+pip_time1:0.00483203
+pip_time2:0.00482917
+pip_time3:0.00469899
+pip_time0:0.00460315
+pip_time1:0.00479102
+pip_time2:0.00491691
+pip_time3:0.00471306
+pip_time0:0.00472713
+pip_time1:0.00470495
+pip_time2:0.00495577
+pip_time3:0.00468302
+pip_time0:0.00464797
+pip_time1:0.00484514
+pip_time2:0.00491095
+pip_time3:0.00487494
+pip_time0:0.00463009
+pip_time1:0.00476503
+pip_time2:0.0048511
+pip_time3:0.00469685
+pip_time0:0.00459099
+pip_time1:0.00473595
+pip_time2:0.00484204
+pip_time3:0.004915
+pip_time0:0.00474
+pip_time1:0.00463104
+pip_time2:0.00497699
+pip_time3:0.00466609
+pip_time0:0.00461912
+pip_time1:0.00464702
+pip_time2:0.00498605
+pip_time3:0.00482702
+pip_time0:0.00487113
+pip_time1:0.00750399
+pip_time2:0.00833702
+pip_time3:0.0089581
+pip_time0:0.00484705
+pip_time1:0.00471711
+pip_time2:0.00490904
+pip_time3:0.00489807
+pip_time0:0.00473404
+pip_time1:0.00472093
+pip_time2:0.00480199
+pip_time3:0.00465393
+pip_time0:0.00471187
+pip_time1:0.00459719
+pip_time2:0.00493288
+pip_time3:0.00463986
+pip_time0:0.00470901
+pip_time1:0.00462294
+pip_time2:0.00487995
+pip_time3:0.00463414
+pip_time0:0.00462389
+pip_time1:0.00489783
+pip_time2:0.00486016
+pip_time3:0.0048039
+pip_time0:0.00462198
+pip_time1:0.00773597
+pip_time2:0.0169361
+pip_time3:0.00519991
+pip_time0:0.00704122
+pip_time1:0.00838804
+pip_time2:0.00605011
+pip_time3:0.00466895
+pip_time0:0.00466681
+pip_time1:0.00462794
+pip_time2:0.004987
+pip_time3:0.0047431
+pip_time0:0.00471497
+pip_time1:0.00465798
+pip_time2:0.00496984
+pip_time3:0.00485587
+pip_time0:0.00472283
+pip_time1:0.00497699
+pip_time2:0.00826597
+pip_time3:0.00472188
+pip_time0:0.00477195
+pip_time1:0.00472808
+pip_time2:0.00615907
+pip_time3:0.00750089
+pip_time0:0.00926995
+pip_time1:0.00486398
+pip_time2:0.00497699
+pip_time3:0.00485802
+pip_time0:0.00481486
+pip_time1:0.00486088
+pip_time2:0.00492382
+pip_time3:0.00479078
+pip_time0:0.00471997
+pip_time1:0.00484204
+pip_time2:0.00483394
+pip_time3:0.00475788
+pip_time0:0.004637
+pip_time1:0.00477791
+pip_time2:0.00612783
+pip_time3:0.00833797
+pip_time0:0.00525999
+pip_time1:0.00477505
+pip_time2:0.00497699
+pip_time3:0.00473905
+pip_time0:0.00623798
+pip_time1:0.00485396
+pip_time2:0.014159
+pip_time3:0.005229
+pip_time0:0.0049932
+pip_time1:0.00465989
+pip_time2:0.00480604
+pip_time3:0.00482011
+pip_time0:0.00485301
+pip_time1:0.0047648
+pip_time2:0.00494385
+pip_time3:0.00466418
+pip_time0:0.00471711
+pip_time1:0.00469995
+pip_time2:0.00478005
+pip_time3:0.00475597
+pip_time0:0.0047431
+pip_time1:0.00472593
+pip_time2:0.00473714
+pip_time3:0.00474906
+pip_time0:0.00476098
+pip_time1:0.00473309
+pip_time2:0.00479484
+pip_time3:0.00473785
+pip_time0:0.016042
+pip_time1:0.00575304
+pip_time2:0.00483298
+pip_time3:0.00479698
+pip_time0:0.0046711
+pip_time1:0.00462484
+pip_time2:0.00495505
+pip_time3:0.00476599
+pip_time0:0.00459385
+pip_time1:0.00461602
+pip_time2:0.00479698
+pip_time3:0.00471306
+pip_time0:0.00467396
+pip_time1:0.00468278
+pip_time2:0.00492787
+pip_time3:0.00469804
+pip_time0:0.00482106
+pip_time1:0.00465202
+pip_time2:0.004951
+pip_time3:0.00491691
+pip_time0:0.00472999
+pip_time1:0.00470209
+pip_time2:0.00495386
+pip_time3:0.00469518
+pip_time0:0.00472593
+pip_time1:0.00462294
+pip_time2:0.00485301
+pip_time3:0.00469995
+pip_time0:0.00464296
+pip_time1:0.004776
+pip_time2:0.00489402
+pip_time3:0.00480103
+pip_time0:0.00462699
+pip_time1:0.00471902
+pip_time2:0.0048511
+pip_time3:0.00481105
+pip_time0:0.00474405
+pip_time1:0.00468302
+pip_time2:0.00486708
+pip_time3:0.00490713
+pip_time0:0.00484896
+pip_time1:0.00464487
+pip_time2:0.004915
+pip_time3:0.00479198
+pip_time0:0.00474691
+pip_time1:0.0047791
+pip_time2:0.00506592
+pip_time3:0.00468183
+pip_time0:0.00462389
+pip_time1:0.00477409
+pip_time2:0.0048089
+pip_time3:0.00472999
+pip_time0:0.00469112
+pip_time1:0.00478601
+pip_time2:0.00489306
+pip_time3:0.00469303
+pip_time0:0.00469184
+pip_time1:0.00464296
+pip_time2:0.00492597
+pip_time3:0.00465703
+pip_time0:0.00461602
+pip_time1:0.00476313
+pip_time2:0.004848
+pip_time3:0.00466394
+pip_time0:0.00468302
+pip_time1:0.00494695
+pip_time2:0.00489998
+pip_time3:0.00464797
+pip_time0:0.00470209
+pip_time1:0.00471497
+pip_time2:0.00478601
+pip_time3:0.00473714
+pip_time0:0.00461507
+pip_time1:0.00460792
+pip_time2:0.00490999
+pip_time3:0.00473619
+pip_time0:0.00478005
+pip_time1:0.00464582
+pip_time2:0.00472188
+pip_time3:0.00464916
+pip_time0:0.00467181
+pip_time1:0.00462484
+pip_time2:0.00499511
+pip_time3:0.00475001
+pip_time0:0.00465918
+pip_time1:0.00470996
+pip_time2:0.00489306
+pip_time3:0.00482082
+pip_time0:0.00471783
+pip_time1:0.00474596
+pip_time2:0.00499892
+pip_time3:0.00470114
+pip_time0:0.00476193
+pip_time1:0.00469398
+pip_time2:0.00494003
+pip_time3:0.00463009
+pip_time0:0.00473285
+pip_time1:0.00468802
+pip_time2:0.00488901
+pip_time3:0.00471187
+pip_time0:0.00472093
+pip_time1:0.00472808
+pip_time2:0.00510788
+pip_time3:0.00694609
+pip_time0:0.015976
+pip_time1:0.00507092
+pip_time2:0.00510502
+pip_time3:0.00470996
+pip_time0:0.00464416
+pip_time1:0.00469208
+pip_time2:0.00505114
+pip_time3:0.004848
+pip_time0:0.00468707
+pip_time1:0.0047431
+pip_time2:0.00480008
+pip_time3:0.00483489
+--------------------finish algorithm !
+all_epoch_time: 0.0204568
+max train acc: 0
+max val acc: 0
+max test acc: 0
+exec_time=10.201735(s)

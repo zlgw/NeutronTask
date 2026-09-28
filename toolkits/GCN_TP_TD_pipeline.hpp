@@ -25,7 +25,7 @@ public:
     Graph<Empty> *graph;
     FullyRepGraph* full_rep_graph;
 
-    HoriDecouplePartition *pipeline_partitioner;
+    HoriDecouplePartition *pipeline_partitioner;//每个chunk自己持有X_T,x_P,stream等
     
     //NN
     GNNDatum *gnndatum;
@@ -34,7 +34,7 @@ public:
     // NtsVar MASK;
 
     // Variables
-    std::vector<Parameter *> P;
+    std::vector<Parameter *> P;//每层一个线性参数
     std::vector<std::vector<Parameter *>> device_NN_P;
     std::vector<NtsVar> X;
     std::vector<std::vector<NtsVar>> X_device;
@@ -126,7 +126,7 @@ public:
     }
 
     void init_graph(){
-        full_rep_graph = new FullyRepGraph(graph);
+        full_rep_graph = new FullyRepGraph(graph);//全量图表示
         full_rep_graph->GenerateAll();
         full_rep_graph->SyncAndLog("read_finish");
         if(num_devices > 1){//多GPU要创建多个ctx，还没写
@@ -147,7 +147,7 @@ public:
         beta2 = 0.999;
         epsilon = 1e-9;
 
-        gnndatum = new GNNDatum(graph->gnnctx, graph);
+        gnndatum = new GNNDatum(graph->gnnctx, graph);//feature、label、mask
         if (0 == graph->config->feature_file.compare("random")) {
             gnndatum->random_generate();
         } else {
@@ -580,7 +580,7 @@ public:
             epoch_time -= get_time();
 
             //forward
-            std::function pipeline_T = [&]
+            auto pipeline_T = [&]
                 {
                     for(int i = 0; i < num_pipelines; i++)
                     {
@@ -599,7 +599,7 @@ public:
                     }
                 };
 
-            std::function pipeline_P = [&]
+            auto pipeline_P = [&]
                 {
                     for(int step = 0; step < num_pipelines; step++)
                     {
@@ -631,7 +631,7 @@ public:
                     }
                 };
 
-            std::function pipeline_T_B = [&]
+            auto pipeline_T_B = [&]
                 {
                     for(int step = 0; step < num_pipelines; step++)
                     {

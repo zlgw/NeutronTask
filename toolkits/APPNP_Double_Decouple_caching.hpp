@@ -631,7 +631,7 @@ public:
             epoch_time -= get_time();
 
             //forward
-            std::function pipeline_T = [&]
+            auto pipeline_T = [&]
                 {
                     for(int i = 0; i < num_pipelines; i++)
                     {
@@ -650,7 +650,7 @@ public:
                     }
                 };
 
-            std::function pipeline_P = [&]
+            auto pipeline_P = [&]
                 {
                     for(int step = 0; step < num_pipelines; step++)
                     {
@@ -682,7 +682,7 @@ public:
                     }
                 };
 
-            std::function pipeline_T_B = [&]
+            auto pipeline_T_B = [&]
                 {
                     for(int step = 0; step < num_pipelines; step++)
                     {

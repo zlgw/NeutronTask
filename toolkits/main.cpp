@@ -35,8 +35,10 @@ Copyright (c) 2021-2022 Qiange Wang, Northeastern University
 #include "GCN_CPU_decoupled.hpp"
 #include "GCN_TP_TD_wopipeline.hpp"
 #include "GCN_TP_TD_pipeline.hpp"
+#include "GCN_TP_TD_pipeline_tensor.hpp"
 #include "APPNP_Double_Decouple_caching.hpp"
 #include "GAT_Double_Decouple_pipeline.hpp"
+#include "GAT_Double_Decouple_pipeline_tensor.hpp"
 #endif
 
 int main(int argc, char **argv) {
@@ -234,6 +236,13 @@ int main(int argc, char **argv) {
     ntsAPPNPGPUs->init_graph();
     ntsAPPNPGPUs->init_nn();
     ntsAPPNPGPUs->run();
+  } else if (graph->config->algorithm == std::string("GCNTPTDpipelineTensor")) {
+    graph->load_directed(graph->config->edge_file, graph->config->vertices);
+    graph->generate_backward_structure();
+    GCN_TP_TD_pipeline_Tensor_impl *ntsAPPNPGPUs = new GCN_TP_TD_pipeline_Tensor_impl(graph, iterations);
+    ntsAPPNPGPUs->init_graph();
+    ntsAPPNPGPUs->init_nn();
+    ntsAPPNPGPUs->run();
   } else if (graph->config->algorithm == std::string("APPNPDoubleDecoupleCaching")) {
     graph->load_directed(graph->config->edge_file, graph->config->vertices);
     graph->generate_backward_structure();
@@ -248,7 +257,15 @@ int main(int argc, char **argv) {
     ntsGATGPUs->init_graph();
     ntsGATGPUs->init_nn();
     ntsGATGPUs->run();
+  }else if (graph->config->algorithm == std::string("GATDoubleDecouplePipelineTensor")) {
+    graph->load_directed(graph->config->edge_file, graph->config->vertices);
+    graph->generate_backward_structure();
+    GAT_Double_Decouple_pipeline_Tensor_impl *ntsGATGPUs = new GAT_Double_Decouple_pipeline_Tensor_impl(graph, iterations);
+    ntsGATGPUs->init_graph();
+    ntsGATGPUs->init_nn();
+    ntsGATGPUs->run();
   }
+
 #endif
   exec_time += get_time();
   if (graph->partition_id == 0) {

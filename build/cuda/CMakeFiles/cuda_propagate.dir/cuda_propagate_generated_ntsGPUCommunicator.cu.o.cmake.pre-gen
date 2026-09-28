@@ -58,19 +58,19 @@ if(NOT generated_file)
 endif()
 
 # Set these up as variables to make reading the generated file easier
-set(CMAKE_COMMAND "/usr/bin/cmake") # path
-set(source_file "/home/hdd2/lusz/NeutronTask/cuda/ntsGPUCommunicator.cu") # path
-set(NVCC_generated_dependency_file "/home/hdd2/lusz/NeutronTask/build/cuda/CMakeFiles/cuda_propagate.dir//cuda_propagate_generated_ntsGPUCommunicator.cu.o.NVCC-depend") # path
-set(cmake_dependency_file "/home/hdd2/lusz/NeutronTask/build/cuda/CMakeFiles/cuda_propagate.dir//cuda_propagate_generated_ntsGPUCommunicator.cu.o.depend") # path
+set(CMAKE_COMMAND "/usr/local/bin/cmake") # path
+set(source_file "/home/liuyx/NeutronTask/cuda/ntsGPUCommunicator.cu") # path
+set(NVCC_generated_dependency_file "/home/liuyx/NeutronTask/build/cuda/CMakeFiles/cuda_propagate.dir//cuda_propagate_generated_ntsGPUCommunicator.cu.o.NVCC-depend") # path
+set(cmake_dependency_file "/home/liuyx/NeutronTask/build/cuda/CMakeFiles/cuda_propagate.dir//cuda_propagate_generated_ntsGPUCommunicator.cu.o.depend") # path
 set(CUDA_make2cmake "/home/fuzb/lib/libtorch-1.13/libtorch/share/cmake/Caffe2/Modules_CUDA_fix/upstream/FindCUDA/make2cmake.cmake") # path
 set(CUDA_parse_cubin "/home/fuzb/lib/libtorch-1.13/libtorch/share/cmake/Caffe2/Modules_CUDA_fix/upstream/FindCUDA/parse_cubin.cmake") # path
 set(build_cubin OFF) # bool
-set(CUDA_HOST_COMPILER "/bin/cc") # path
+set(CUDA_HOST_COMPILER "/usr/bin/cc") # path
 # We won't actually use these variables for now, but we need to set this, in
 # order to force this file to be run again if it changes.
-set(generated_file_path "/home/hdd2/lusz/NeutronTask/build/cuda/CMakeFiles/cuda_propagate.dir//.") # path
-set(generated_file_internal "/home/hdd2/lusz/NeutronTask/build/cuda/CMakeFiles/cuda_propagate.dir//./cuda_propagate_generated_ntsGPUCommunicator.cu.o") # path
-set(generated_cubin_file_internal "/home/hdd2/lusz/NeutronTask/build/cuda/CMakeFiles/cuda_propagate.dir//./cuda_propagate_generated_ntsGPUCommunicator.cu.o.cubin.txt") # path
+set(generated_file_path "/home/liuyx/NeutronTask/build/cuda/CMakeFiles/cuda_propagate.dir//.") # path
+set(generated_file_internal "/home/liuyx/NeutronTask/build/cuda/CMakeFiles/cuda_propagate.dir//./cuda_propagate_generated_ntsGPUCommunicator.cu.o") # path
+set(generated_cubin_file_internal "/home/liuyx/NeutronTask/build/cuda/CMakeFiles/cuda_propagate.dir//./cuda_propagate_generated_ntsGPUCommunicator.cu.o.cubin.txt") # path
 
 set(CUDA_NVCC_EXECUTABLE "/usr/local/cuda/bin/nvcc") # path
 set(CUDA_NVCC_FLAGS -gencode;arch=compute_86,code=sm_86 -std=c++14 -O3 -G -g ;; ) # list

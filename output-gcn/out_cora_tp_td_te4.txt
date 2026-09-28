@@ -1,0 +1,132 @@
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+algorithm	:	GCNTPTDpipelineTensor
+vertices	:	2708
+epochs		:	201
+layers		:	1433-128-128-128-2
+fanout		:	
+batch_size		:	0
+edge_file	:	./nts_data/reorder/cora-4part/reorder.edge.self
+feature_file	:	./nts_data/cora.featuretable
+label_file	:	./nts_data/cora.labeltable
+mask_file	:	./nts_data/cora.mask
+proc_overlap	:	0
+proc_local	:	0
+proc_cuda	:	0
+proc_rep	:	0
+lock_free	:	1
+optim_kernel	:	0
+learn_rate	:	0.015
+weight_decay	:	0.0005
+decay_rate	:	0.97
+decay_epoch	:	100
+drop_rate	:	0.5
+------------------input info--------------
+2026-04-28 11:24:28 [home/liuyx/NeutronTask/toolkits/GCN_TP_TD_pipeline_tensor.hpp:96:GCN_TP_TD_pipeline_Tensor_impl] INFO  - gpu num: 2
+2026-04-28 11:24:28 [home/liuyx/NeutronTask/toolkits/GCN_TP_TD_pipeline_tensor.hpp:102:GCN_TP_TD_pipeline_Tensor_impl] INFO  - if resourse_decoupled: 1
+2026-04-28 11:24:28 [home/liuyx/NeutronTask/toolkits/GCN_TP_TD_pipeline_tensor.hpp:109:GCN_TP_TD_pipeline_Tensor_impl] INFO  - pipeline num: 4
+NeutronStar::Preprocessing[Generate Full Replicated Graph Topo]
+------------------finish graph preprocessing--------------
+
+read_finish
+edge file path : ./nts_data/reorder/cora-4part/reorder.edge.self
+split path : ./nts_data/reorder/cora-4part/split_edge/partition.info
+ lalalal 0 680
+ lalalal 1 679
+ lalalal 2 673
+ lalalal 3 676
+vtx size : 4
+partition offset : 0 680 1359 2032 2708
+-------------------------------------chunk id : 0  
+		  owned edges:3403, owned vertices:680
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 1  
+		  owned edges:3409, owned vertices:679
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 2  
+		  owned edges:3391, owned vertices:673
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 3  
+		  owned edges:3363, owned vertices:676
+finish generate partition subgraphs
+finish partition to chunks
+--------------------finish algorithm !
+all_epoch_time: 0.0228355
+max train acc: 0
+max val acc: 0
+max test acc: 0
+数据已写入文件 ./outputs/reddit/output_pipeline_reddit4.txt
+exec_time=10.780123(s)

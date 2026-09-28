@@ -26,6 +26,7 @@ Copyright (c) 2023-2024 Zhenbo Fu, Northeastern University
 #include "core/ntsDataloador.hpp"
 #include "core/NtsScheduler.hpp"
 #include <c10/cuda/CUDAStream.h>
+#include <ATen/TensorIndexing.h>
 
 
 class SubgraphSegment
@@ -102,6 +103,9 @@ public:
         batch_size_forward = dst_range[1] - dst_range[0];//本地顶点的数量
         edge_size = edge_size_;
         is_CPU = is_CPU_;
+        // load_graph_to_GPU0 会在设备 0 上分配；释放前必须可区分“未分配”与“已分配”
+        column_offset_gpu0 = nullptr;
+        row_indices_gpu0 = nullptr;
     }
 
     void allocVertexAssociateData()
@@ -205,6 +209,15 @@ public:
     void load_graph_to_GPU0(cudaStream_t cuda_stream)
     {
         cudaSetUsingDevice(0);
+        // 避免同一段重复 load 时覆盖指针导致 GPU0 泄漏
+        if (column_offset_gpu0 != nullptr) {
+            cudaFreeGPU(column_offset_gpu0, cuda_stream);
+            column_offset_gpu0 = nullptr;
+        }
+        if (row_indices_gpu0 != nullptr) {
+            cudaFreeGPU(row_indices_gpu0, cuda_stream);
+            row_indices_gpu0 = nullptr;
+        }
         column_offset_gpu0 = (VertexId *)cudaMallocGPU((batch_size_forward + 1) * sizeof(VertexId), cuda_stream);
         // row_offset_gpu0 = (VertexId *)cudaMallocGPU((batch_size_backward + 1) * sizeof(VertexId), cuda_stream);
         // column_indices_gpu0 = (VertexId *)cudaMallocGPU(edge_size * sizeof(VertexId), cuda_stream);
@@ -225,6 +238,19 @@ public:
         cudaFreeGPU(row_indices_gpu,cuda_stream);
         cudaFreeGPU(edge_weight_forward_gpu,cuda_stream);
         cudaFreeGPU(edge_weight_backward_gpu,cuda_stream);
+    }
+
+    // load_graph_to_GPU0 在设备 0 上分配，必须用同一 stream 释放，否则 GPU0 显存会只涨不跌
+    void free_graph_from_gpu0(cudaStream_t cuda_stream)
+    {
+        if (column_offset_gpu0 != nullptr) {
+            cudaFreeGPU(column_offset_gpu0, cuda_stream);
+            column_offset_gpu0 = nullptr;
+        }
+        if (row_indices_gpu0 != nullptr) {
+            cudaFreeGPU(row_indices_gpu0, cuda_stream);
+            row_indices_gpu0 = nullptr;
+        }
     }
 
 
@@ -692,7 +718,8 @@ public:
         // std::cout << "device id[" << global_device_id << "] label size: " << label.sizes() << std::endl;
         // std::cout << "device id[" << global_device_id << "] feature size: " << feature.sizes() << std::endl;
 
-        X[0] = feature.cuda().set_requires_grad(true);
+        // X[0] = feature.cuda().set_requires_grad(true);
+        X[0] = feature.cuda();
         label_gpu = label.cuda();
         mask_gpu = mask.cuda();
         
@@ -736,7 +763,8 @@ public:
     {
         cudaSetUsingDevice(global_device_id);
 
-        X[0] = feature.cuda().set_requires_grad(true);
+        // X[0] = feature.cuda().set_requires_grad(true);
+        X[0] = feature.cuda();
         
         //parameter
         torch::Device GPU(torch::kCUDA, global_device_id);
@@ -753,7 +781,8 @@ public:
     {
         cudaSetUsingDevice(global_device_id);
 
-        X[0] = feature.cuda().set_requires_grad(true);
+        // X[0] = feature.cuda().set_requires_grad(true);
+        X[0] = feature.cuda();
         
         printf("decouple(T before P) device [%d] finish load NN data to multi GPU\n", global_device_id);
     }
@@ -1689,6 +1718,12 @@ public:
     void GenerateAll(std::function<ValueType(VertexId, VertexId)> weight_compute, 
                                     VertexId *reorder_column_offset, VertexId *reorder_row_indices)
     {
+        // // 1. 把 owned_edges 类型从 int/VertexId 改成 long long
+        // long long owned_edges; // 全局/类成员变量
+
+        // // 2. 计算边数时强制使用64位
+        // owned_edges = (long long)reorder_column_offset[chunk_offset[chunk_id+1]] 
+        //             - (long long)reorder_column_offset[chunk_offset[chunk_id]];
         owned_edges = reorder_column_offset[chunk_offset[chunk_id+1]] - reorder_column_offset[chunk_offset[chunk_id]];
 
         printf("-------------------------------------chunk id : %d  \n\t\t  owned edges:%d, owned vertices:%d\n", 
@@ -1860,13 +1895,12 @@ public:
     {
         // LOG_INFO("start load T");
         cudaSetUsingDevice(0);
-        for(int i = 0; i < graph->gnnctx->layer_size.size(); i++)
-        {
-            NtsVar d;
-            X_T.push_back(d);
-            // LOG_INFO("X_T.size():%d",X_T.size());
-        }
-        X_T[0] = feature.cuda().set_requires_grad(true);
+        // 关键：每次 pipeline load 都必须重置 X_T，避免 push_back 累积导致尾部出现 undefined tensor
+        // 这会在后续 decoupled_T 中触发 detach()/size(1) 等错误。
+        X_T.clear();
+        X_T.resize(graph->gnnctx->layer_size.size());
+        // X_T[0] = feature.cuda().set_requires_grad(true);
+        X_T[0] = feature.cuda();
         // CHECK_CUDA_RESULT (cudaDeviceSynchronize())
         // LOG_INFO("X_T.size():%d",X_T.size());
         // LOG_INFO("end load T");
@@ -1880,12 +1914,13 @@ public:
         mask_gpu = mask.cuda();
         K = K_;
         // LOG_INFO("2");
-        for(int i = 0; i < K + 1; i++)
-        {
-            NtsVar d;
-            X_P.push_back(d);
-            X_PB.push_back(d);
-        }
+        // 重要：这一阶段会在每个 epoch 内反复调用。这里必须幂等地重置容器，
+        // 否则一旦某次调用没能匹配 free_graph_from_P_gpu()，会导致 X_P/X_PB 持续增长并最终 OOM。
+        X_P.clear();
+        X_PB.clear();
+        X_P.resize(K + 1);
+        X_PB.resize(K + 1);
+        X_P_APPNP = NtsVar();
         // LOG_INFO("3");
         for(int j = 0; j < graph_topo.size(); j++)
         {
@@ -1920,11 +1955,12 @@ public:
     // add by lusz
     void free_feat_from_gpu0(){
         cudaSetUsingDevice(0);
-        for(int i = 0; i < graph->gnnctx->layer_size.size(); i++)
-        {
-            X_T.pop_back();
+        // 彻底清空，避免残留 undefined tensor 被下一轮误用
+        for (auto &t : X_T) {
+            t = NtsVar();
         }
-        // X_T[0] = feature.cuda().set_requires_grad(true);
+        X_T.clear();
+        CHECK_CUDA_RESULT(cudaDeviceSynchronize());
     }
 
     // add by lusz
@@ -1933,26 +1969,39 @@ public:
         cudaSetUsingDevice(gpu_id);
         // free(label_gpu.data_ptr());
         // free(mask_gpu.data_ptr());
-        label_gpu.resize_(at::IntArrayRef{0});
-        mask_gpu.resize_(at::IntArrayRef{0});
+        // 释放张量引用（让 allocator 可以回收/复用）
+        label_gpu = NtsVar();
+        mask_gpu = NtsVar();
         // free(K.data_ptr());
         // label_gpu.reset();
         // mask_gpu.reset();
         // LOG_INFO("2");
         // cudaFreeGPU(K,cs->stream);
-        for(int i = 0; i < K + 1; i++)
-        {
-            X_P.pop_back();
-            X_PB.pop_back();
-        }
+        X_P_APPNP = NtsVar();
+        X_P.clear();
+        X_PB.clear();
         // LOG_INFO("3");
         for(int j = 0; j < graph_topo.size(); j++)
         {
             graph_topo[j]->free_graph_from_per_gpu(cs->stream);
         }
+        CHECK_CUDA_RESULT(cudaStreamSynchronize(cs->stream));
+        // 确保本 chunk 在 P 卡上的异步 free 全部完成，再进入下一 chunk 的 cudaMalloc，
+        // 否则可能出现“前向-only 仍 OOM”（实为时序/碎片导致下一波大块分配失败）。
+        CHECK_CUDA_RESULT(cudaDeviceSynchronize());
+
+        // 每个 SubgraphSegment 在 GPU0 上还有一份 column_offset / row_indices（Scatter 等用），
+        // 此前未释放会导致「总是 0 号 GPU 先爆」。
+        cudaSetUsingDevice(0);
+        for (int j = 0; j < graph_topo.size(); j++) {
+            graph_topo[j]->free_graph_from_gpu0(cs0->stream);
+        }
+        CHECK_CUDA_RESULT(cudaStreamSynchronize(cs0->stream));
+        CHECK_CUDA_RESULT(cudaDeviceSynchronize());
+
         // LOG_INFO("4");
     }
-
+// TODO: 图阶段只用前1/3的feature维度（列切分）
     void send_embedding()
     {
         // LOG_INFO("1");
@@ -1960,7 +2009,16 @@ public:
         cudaSetUsingDevice(gpu_id);
         // LOG_INFO("gpu_id:%d",gpu_id);
         // LOG_INFO("X_T.size():%d",X_T.size());// 3
+        auto x = X_T[X_T.size() - 1];
+        auto D = x.size(1);
+        auto Dcut = D / 3;
+        if (Dcut <= 0) {
+            Dcut = D; // 兜底：维度太小就不切
+        }
+        using at::indexing::Slice;
         X_P[0] = X_T[X_T.size() - 1].to(at::DeviceType::CUDA, gpu_id);
+        // X_P[0] = x.index({Slice(), Slice(0, Dcut)}).to(at::DeviceType::CUDA, gpu_id);
+        // LOG_INFO("D=%ld Dcut=%ld X_P0=%ld",D,Dcut,X_P[0].size(1));
         CHECK_CUDA_RESULT(cudaDeviceSynchronize());
         // LOG_INFO("2");
         //x_p_APPNP = SPMM(a * X)

@@ -2,6 +2,10 @@ cmake_minimum_required(VERSION 3.0 FATAL_ERROR)
 add_definitions(-w)
 
 set(CMAKE_CUDA_COMPILER /usr/local/cuda/bin/nvcc)
+set(CMAKE_CXX_STANDARD 14) # 建议先用 C++14 测试是否能编译通过
+set(CMAKE_CUDA_STANDARD 14) # 必须加上这句
+set(CMAKE_CUDA_STANDARD_REQUIRED ON)
+
 # please change this to the path where you put libtorch
 # TODO: torch path should not hard coded in cmake file
 # list(APPEND CMAKE_PREFIX_PATH "/home/fuzb/lib/libtorch-1.9-cu111/")

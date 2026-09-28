@@ -1,0 +1,322 @@
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+algorithm	:	GATDoubleDecouplePipelineTensor
+vertices	:	65608366
+epochs		:	201
+layers		:	256-128-128-128-128-128-128-128-33
+fanout		:	
+batch_size		:	0
+edge_file	:	/home/hdd/liuyx/NeutronBench/data/friendster/friendster.edge
+feature_file	:	random
+label_file	:	/home/hdd/liuyx/NeutronBench/data/friendster/friendster.label
+mask_file	:	/home/hdd/liuyx/NeutronBench/data/friendster/friendster.mask
+proc_overlap	:	0
+proc_local	:	0
+proc_cuda	:	0
+proc_rep	:	0
+lock_free	:	1
+optim_kernel	:	0
+learn_rate	:	0.015
+weight_decay	:	0.0005
+decay_rate	:	0.97
+decay_epoch	:	100
+drop_rate	:	0.5
+------------------input info--------------
+2026-04-13 16:31:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:99:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - gpu num: 2
+2026-04-13 16:31:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:105:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - if resourse_decoupled: 1
+2026-04-13 16:31:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:112:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - pipeline num: 40
+NeutronStar::Preprocessing[Generate Full Replicated Graph Topo]
+------------------finish graph preprocessing--------------
+
+read_finish
+print:65608366
+edge file path : /home/hdd/liuyx/NeutronBench/data/friendster/friendster.edge
+split path : /home/hdd/liuyx/NeutronBench/data/friendster/split_edge/partition.info
+ lalalal 0 1640210
+ lalalal 1 1640210
+ lalalal 2 1640210
+ lalalal 3 1640210
+ lalalal 4 1640210
+ lalalal 5 1640210
+ lalalal 6 1640209
+ lalalal 7 1640209
+ lalalal 8 1640209
+ lalalal 9 1640209
+ lalalal 10 1640209
+ lalalal 11 1640209
+ lalalal 12 1640209
+ lalalal 13 1640209
+ lalalal 14 1640209
+ lalalal 15 1640209
+ lalalal 16 1640209
+ lalalal 17 1640209
+ lalalal 18 1640209
+ lalalal 19 1640209
+ lalalal 20 1640209
+ lalalal 21 1640209
+ lalalal 22 1640209
+ lalalal 23 1640209
+ lalalal 24 1640209
+ lalalal 25 1640209
+ lalalal 26 1640209
+ lalalal 27 1640209
+ lalalal 28 1640209
+ lalalal 29 1640209
+ lalalal 30 1640209
+ lalalal 31 1640209
+ lalalal 32 1640209
+ lalalal 33 1640209
+ lalalal 34 1640209
+ lalalal 35 1640209
+ lalalal 36 1640209
+ lalalal 37 1640209
+ lalalal 38 1640209
+ lalalal 39 1640209
+vtx size : 40
+partition offset : 0 1640210 3280420 4920630 6560840 8201050 9841260 11481469 13121678 14761887 16402096 18042305 19682514 21322723 22962932 24603141 26243350 27883559 29523768 31163977 32804186 34444395 36084604 37724813 39365022 41005231 42645440 44285649 45925858 47566067 49206276 50846485 52486694 54126903 55767112 57407321 59047530 60687739 62327948 63968157 65608366
+-------------------------------------chunk id : 0  
+		  owned edges:19198199, owned vertices:1640210
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 1  
+		  owned edges:35359735, owned vertices:1640210
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 2  
+		  owned edges:42290839, owned vertices:1640210
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 3  
+		  owned edges:48420718, owned vertices:1640210
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 4  
+		  owned edges:50910615, owned vertices:1640210
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 5  
+		  owned edges:47573412, owned vertices:1640210
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 6  
+		  owned edges:47625556, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 7  
+		  owned edges:44376978, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 8  
+		  owned edges:41479072, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 9  
+		  owned edges:45807073, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 10  
+		  owned edges:49328187, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 11  
+		  owned edges:52991537, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 12  
+		  owned edges:53625438, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 13  
+		  owned edges:52996549, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 14  
+		  owned edges:54144066, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 15  
+		  owned edges:56736690, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 16  
+		  owned edges:54892385, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 17  
+		  owned edges:51183634, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 18  
+		  owned edges:49468614, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 19  
+		  owned edges:49644672, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 20  
+		  owned edges:50179268, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 21  
+		  owned edges:50714751, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 22  
+		  owned edges:52454013, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 23  
+		  owned edges:54314694, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 24  
+		  owned edges:53963680, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 25  
+		  owned edges:50438663, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 26  
+		  owned edges:43319260, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 27  
+		  owned edges:44674141, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 28  
+		  owned edges:43420181, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 29  
+		  owned edges:44777276, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 30  
+		  owned edges:44842960, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 31  
+		  owned edges:44432755, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 32  
+		  owned edges:42787794, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 33  
+		  owned edges:40630268, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 34  
+		  owned edges:41975839, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 35  
+		  owned edges:42579702, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 36  
+		  owned edges:45772604, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 37  
+		  owned edges:48276781, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 38  
+		  owned edges:50605080, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 39  
+		  owned edges:33461822, owned vertices:1640209
+finish generate partition subgraphs
+finish partition to chunks
+2026-04-13 16:54:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:661:run_decoupled_version] INFO  - GNNmini::[decoupled.GPU.APPNPimpl] running [201] Epoches
+
+2026-04-13 16:54:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:693:operator()] INFO  - pipid:0, gpuid:1
+pip_time0:1.58304
+2026-04-13 16:54:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:693:operator()] INFO  - pipid:1, gpuid:1
+pip_time1:0.630423
+2026-04-13 16:54:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:693:operator()] INFO  - pipid:2, gpuid:1
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   PID 3877367 RUNNING AT gpunode1
+=   EXIT CODE: 134
+=   CLEANING UP REMAINING PROCESSES
+=   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
+===================================================================================
+YOUR APPLICATION TERMINATED WITH THE EXIT STRING: Aborted (signal 6)
+This typically refers to a problem with your application.
+Please see the FAQ page for debugging suggestions

@@ -66,7 +66,8 @@ To build:
 mkdir build
 
 cd build
-
+export CC=/usr/bin/gcc-9
+export CXX=/usr/bin/g++-9
 cmake ..
 
 make -j4

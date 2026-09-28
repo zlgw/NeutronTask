@@ -1,0 +1,132 @@
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+algorithm	:	GCNTPTDpipelineTensor
+vertices	:	232965
+epochs		:	201
+layers		:	602-256-256-256-256-256-256-256-13
+fanout		:	
+batch_size		:	0
+edge_file	:	/home/hdd/liuyx/nts_data/reorder/reddit/reorder.edge.self
+feature_file	:	/home/hdd/liuyx/nts_data/reorder/reddit/reorder.featuretable
+label_file	:	/home/hdd/liuyx/nts_data/reorder/reddit/reorder.labeltable
+mask_file	:	/home/hdd/liuyx/nts_data/reorder/reddit/reorder.mask
+proc_overlap	:	0
+proc_local	:	0
+proc_cuda	:	0
+proc_rep	:	0
+lock_free	:	1
+optim_kernel	:	0
+learn_rate	:	0.015
+weight_decay	:	0.0005
+decay_rate	:	0.97
+decay_epoch	:	100
+drop_rate	:	0.5
+------------------input info--------------
+2026-04-28 13:41:16 [home/liuyx/NeutronTask/toolkits/GCN_TP_TD_pipeline_tensor.hpp:96:GCN_TP_TD_pipeline_Tensor_impl] INFO  - gpu num: 2
+2026-04-28 13:41:16 [home/liuyx/NeutronTask/toolkits/GCN_TP_TD_pipeline_tensor.hpp:102:GCN_TP_TD_pipeline_Tensor_impl] INFO  - if resourse_decoupled: 1
+2026-04-28 13:41:16 [home/liuyx/NeutronTask/toolkits/GCN_TP_TD_pipeline_tensor.hpp:109:GCN_TP_TD_pipeline_Tensor_impl] INFO  - pipeline num: 4
+NeutronStar::Preprocessing[Generate Full Replicated Graph Topo]
+------------------finish graph preprocessing--------------
+
+read_finish
+edge file path : /home/hdd/liuyx/nts_data/reorder/reddit/reorder.edge.self
+split path : /home/hdd/liuyx/nts_data/reorder/reddit/split_edge/partition.info
+ lalalal 0 57569
+ lalalal 1 59845
+ lalalal 2 58682
+ lalalal 3 56869
+vtx size : 4
+partition offset : 0 57569 117414 176096 232965
+-------------------------------------chunk id : 0  
+		  owned edges:21462031, owned vertices:57569
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 1  
+		  owned edges:18741842, owned vertices:59845
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 2  
+		  owned edges:55065188, owned vertices:58682
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 3  
+		  owned edges:19579796, owned vertices:56869
+finish generate partition subgraphs
+finish partition to chunks
+--------------------finish algorithm !
+all_epoch_time: 0.160396
+max train acc: 0
+max val acc: 0
+max test acc: 0
+数据已写入文件 ./outputs/reddit/output_pipeline_reddit4.txt
+exec_time=115.289112(s)

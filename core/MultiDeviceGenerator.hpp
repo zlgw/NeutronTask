@@ -1039,11 +1039,12 @@ public:
         // debug_chunk();
 
     }
-
+    //固定T_num和P_num
     void compute_P_T_GPUs(int layer_T, int layer_P)
     {
         T_num = 1;
-        P_num = num_devices - T_num;
+        P_num = 1;//TODO: 后续需要根据实际情况计算P_num
+        // P_num = num_devices - T_num;
         // if (num_devices <= 0) {
         //     printf("Error: num_devices must be greater than 0.\n");
         //     return;

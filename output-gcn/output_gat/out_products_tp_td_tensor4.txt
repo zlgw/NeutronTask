@@ -1,0 +1,937 @@
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+algorithm	:	GATDoubleDecouplePipelineTensor
+vertices	:	2449029
+epochs		:	201
+layers		:	100-256-256-256-15
+fanout		:	
+batch_size		:	0
+edge_file	:	/home/hdd/liuyx/nts_data/reorder/ogbn-products/reorder.edge.self
+feature_file	:	/home/hdd/liuyx/nts_data/reorder/ogbn-products/reorder.featuretable
+label_file	:	/home/hdd/liuyx/nts_data/reorder/ogbn-products/reorder.labeltable
+mask_file	:	/home/hdd/liuyx/nts_data/reorder/ogbn-products/reorder.mask
+proc_overlap	:	0
+proc_local	:	0
+proc_cuda	:	0
+proc_rep	:	0
+lock_free	:	1
+optim_kernel	:	0
+learn_rate	:	0.015
+weight_decay	:	0.0005
+decay_rate	:	0.97
+decay_epoch	:	100
+drop_rate	:	0.5
+------------------input info--------------
+2026-04-28 16:22:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:100:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - gpu num: 2
+2026-04-28 16:22:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:106:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - if resourse_decoupled: 1
+2026-04-28 16:22:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:113:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - pipeline num: 4
+NeutronStar::Preprocessing[Generate Full Replicated Graph Topo]
+------------------finish graph preprocessing--------------
+
+read_finish
+edge file path : /home/hdd/liuyx/nts_data/reorder/ogbn-products/reorder.edge.self
+split path : /home/hdd/liuyx/nts_data/reorder/ogbn-products/split_edge/partition.info
+ lalalal 0 537890
+ lalalal 1 836842
+ lalalal 2 532879
+ lalalal 3 541418
+vtx size : 4
+partition offset : 0 537890 1374732 1907611 2449029
+-------------------------------------chunk id : 0  
+		  owned edges:31235583, owned vertices:537890
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 1  
+		  owned edges:45718050, owned vertices:836842
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 2  
+		  owned edges:20543868, owned vertices:532879
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 3  
+		  owned edges:28669552, owned vertices:541418
+finish generate partition subgraphs
+finish partition to chunks
+2026-04-28 16:23:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:630:run_decoupled_version] INFO  - GNNmini::[decoupled.GPU.APPNPimpl] running [201] Epoches
+
+pip_time0:1.13391
+pip_time1:0.162261
+pip_time2:0.089587
+pip_time3:0.099607
+pip_time0:0.119302
+pip_time1:0.160537
+pip_time2:0.0869281
+pip_time3:0.101142
+pip_time0:0.119231
+pip_time1:0.159018
+pip_time2:0.0888488
+pip_time3:0.100988
+pip_time0:0.113946
+pip_time1:0.159981
+pip_time2:0.088382
+pip_time3:0.099293
+pip_time0:0.118373
+pip_time1:0.162079
+pip_time2:0.0892711
+pip_time3:0.098799
+pip_time0:0.122566
+pip_time1:0.159691
+pip_time2:0.0897162
+pip_time3:0.0983601
+pip_time0:0.120423
+pip_time1:0.162498
+pip_time2:0.090065
+pip_time3:0.102084
+pip_time0:0.117739
+pip_time1:0.160233
+pip_time2:0.090358
+pip_time3:0.098429
+pip_time0:0.117433
+pip_time1:0.161444
+pip_time2:0.089772
+pip_time3:0.0999839
+pip_time0:0.115151
+pip_time1:0.159452
+pip_time2:0.0876091
+pip_time3:0.0998089
+pip_time0:0.117671
+pip_time1:0.159863
+pip_time2:0.089731
+pip_time3:0.0981131
+pip_time0:0.120046
+pip_time1:0.160602
+pip_time2:0.089221
+pip_time3:0.099757
+pip_time0:0.115123
+pip_time1:0.157406
+pip_time2:0.08848
+pip_time3:0.0999229
+pip_time0:0.117865
+pip_time1:0.161651
+pip_time2:0.0946481
+pip_time3:0.102588
+pip_time0:0.114868
+pip_time1:0.158656
+pip_time2:0.090034
+pip_time3:0.0998571
+pip_time0:0.119235
+pip_time1:0.162908
+pip_time2:0.0897548
+pip_time3:0.0983069
+pip_time0:0.120206
+pip_time1:0.162531
+pip_time2:0.090507
+pip_time3:0.098244
+pip_time0:0.122991
+pip_time1:0.159653
+pip_time2:0.089885
+pip_time3:0.100526
+pip_time0:0.118532
+pip_time1:0.162436
+pip_time2:0.0900531
+pip_time3:0.0983598
+pip_time0:0.120695
+pip_time1:0.165075
+pip_time2:0.0919361
+pip_time3:0.101198
+pip_time0:0.120663
+pip_time1:0.156344
+pip_time2:0.0867591
+pip_time3:0.101235
+pip_time0:0.116164
+pip_time1:0.159682
+pip_time2:0.091995
+pip_time3:0.0987432
+pip_time0:0.119719
+pip_time1:0.161869
+pip_time2:0.0903189
+pip_time3:0.098316
+pip_time0:0.117284
+pip_time1:0.161768
+pip_time2:0.0890861
+pip_time3:0.101791
+pip_time0:0.120578
+pip_time1:0.162333
+pip_time2:0.09023
+pip_time3:0.098582
+pip_time0:0.115312
+pip_time1:0.160368
+pip_time2:0.0870321
+pip_time3:0.101073
+pip_time0:0.116401
+pip_time1:0.171993
+pip_time2:0.0890779
+pip_time3:0.101622
+pip_time0:0.114981
+pip_time1:0.157848
+pip_time2:0.0887039
+pip_time3:0.099303
+pip_time0:0.117359
+pip_time1:0.162093
+pip_time2:0.0903251
+pip_time3:0.0986381
+pip_time0:0.118371
+pip_time1:0.166446
+pip_time2:0.093045
+pip_time3:0.101844
+pip_time0:0.11628
+pip_time1:0.158683
+pip_time2:0.0900362
+pip_time3:0.100021
+pip_time0:0.120474
+pip_time1:0.163863
+pip_time2:0.0909681
+pip_time3:0.100565
+pip_time0:0.11911
+pip_time1:0.162599
+pip_time2:0.089643
+pip_time3:0.100531
+pip_time0:0.119611
+pip_time1:0.159831
+pip_time2:0.0911038
+pip_time3:0.0994961
+pip_time0:0.117988
+pip_time1:0.16308
+pip_time2:0.0907218
+pip_time3:0.100052
+pip_time0:0.116239
+pip_time1:0.158764
+pip_time2:0.0874748
+pip_time3:0.101544
+pip_time0:0.117801
+pip_time1:0.160821
+pip_time2:0.092845
+pip_time3:0.101909
+pip_time0:0.118499
+pip_time1:0.163016
+pip_time2:0.0900478
+pip_time3:0.10055
+pip_time0:0.119427
+pip_time1:0.163398
+pip_time2:0.091121
+pip_time3:0.0989008
+pip_time0:0.117981
+pip_time1:0.163388
+pip_time2:0.0925469
+pip_time3:0.099802
+pip_time0:0.121793
+pip_time1:0.165631
+pip_time2:0.0908129
+pip_time3:0.10212
+pip_time0:0.119379
+pip_time1:0.159582
+pip_time2:0.090373
+pip_time3:0.100113
+pip_time0:0.120652
+pip_time1:0.161441
+pip_time2:0.0922341
+pip_time3:0.104473
+pip_time0:0.122441
+pip_time1:0.163999
+pip_time2:0.0902431
+pip_time3:0.099781
+pip_time0:0.117182
+pip_time1:0.164235
+pip_time2:0.090595
+pip_time3:0.101192
+pip_time0:0.116654
+pip_time1:0.16033
+pip_time2:0.087368
+pip_time3:0.102538
+pip_time0:0.117008
+pip_time1:0.158815
+pip_time2:0.0893211
+pip_time3:0.101802
+pip_time0:0.117404
+pip_time1:0.160765
+pip_time2:0.090625
+pip_time3:0.100028
+pip_time0:0.119325
+pip_time1:0.16344
+pip_time2:0.0913281
+pip_time3:0.100882
+pip_time0:0.119248
+pip_time1:0.159498
+pip_time2:0.0879209
+pip_time3:0.101602
+pip_time0:0.117888
+pip_time1:0.164275
+pip_time2:0.0893719
+pip_time3:0.101779
+pip_time0:0.117984
+pip_time1:0.163726
+pip_time2:0.0889978
+pip_time3:0.102327
+pip_time0:0.117726
+pip_time1:0.158772
+pip_time2:0.0909801
+pip_time3:0.099817
+pip_time0:0.11965
+pip_time1:0.163953
+pip_time2:0.0907321
+pip_time3:0.100493
+pip_time0:0.118586
+pip_time1:0.161116
+pip_time2:0.092695
+pip_time3:0.101337
+pip_time0:0.118343
+pip_time1:0.163022
+pip_time2:0.0872352
+pip_time3:0.10301
+pip_time0:0.114998
+pip_time1:0.159906
+pip_time2:0.0894399
+pip_time3:0.100124
+pip_time0:0.119621
+pip_time1:0.168108
+pip_time2:0.0881169
+pip_time3:0.101093
+pip_time0:0.119859
+pip_time1:0.161245
+pip_time2:0.0914249
+pip_time3:0.10068
+pip_time0:0.119505
+pip_time1:0.162314
+pip_time2:0.090539
+pip_time3:0.100749
+pip_time0:0.118648
+pip_time1:0.161986
+pip_time2:0.0903218
+pip_time3:0.101485
+pip_time0:0.115648
+pip_time1:0.160782
+pip_time2:0.0915611
+pip_time3:0.109019
+pip_time0:0.11857
+pip_time1:0.164718
+pip_time2:0.0906379
+pip_time3:0.100296
+pip_time0:0.120314
+pip_time1:0.163939
+pip_time2:0.0920699
+pip_time3:0.0989618
+pip_time0:0.119545
+pip_time1:0.164223
+pip_time2:0.0906501
+pip_time3:0.100449
+pip_time0:0.120882
+pip_time1:0.161523
+pip_time2:0.0912769
+pip_time3:0.101505
+pip_time0:0.118493
+pip_time1:0.160689
+pip_time2:0.09147
+pip_time3:0.10075
+pip_time0:0.119372
+pip_time1:0.162977
+pip_time2:0.091959
+pip_time3:0.104845
+pip_time0:0.115601
+pip_time1:0.160482
+pip_time2:0.0896239
+pip_time3:0.100647
+pip_time0:0.119157
+pip_time1:0.161418
+pip_time2:0.0909231
+pip_time3:0.100604
+pip_time0:0.119851
+pip_time1:0.16318
+pip_time2:0.0905991
+pip_time3:0.100435
+pip_time0:0.119267
+pip_time1:0.161002
+pip_time2:0.0905869
+pip_time3:0.100519
+pip_time0:0.119446
+pip_time1:0.162327
+pip_time2:0.0907259
+pip_time3:0.101176
+pip_time0:0.118686
+pip_time1:0.160795
+pip_time2:0.0895669
+pip_time3:0.10029
+pip_time0:0.122323
+pip_time1:0.16131
+pip_time2:0.0906079
+pip_time3:0.100702
+pip_time0:0.119466
+pip_time1:0.166096
+pip_time2:0.0886862
+pip_time3:0.102048
+pip_time0:0.117705
+pip_time1:0.161227
+pip_time2:0.0896289
+pip_time3:0.101594
+pip_time0:0.119527
+pip_time1:0.162002
+pip_time2:0.0907419
+pip_time3:0.101112
+pip_time0:0.119407
+pip_time1:0.161423
+pip_time2:0.0902772
+pip_time3:0.10024
+pip_time0:0.119943
+pip_time1:0.162915
+pip_time2:0.0904901
+pip_time3:0.10173
+pip_time0:0.121239
+pip_time1:0.162684
+pip_time2:0.0903389
+pip_time3:0.101401
+pip_time0:0.118305
+pip_time1:0.162014
+pip_time2:0.091032
+pip_time3:0.10187
+pip_time0:0.117847
+pip_time1:0.161993
+pip_time2:0.093636
+pip_time3:0.103331
+pip_time0:0.11679
+pip_time1:0.160483
+pip_time2:0.090373
+pip_time3:0.10197
+pip_time0:0.118202
+pip_time1:0.160931
+pip_time2:0.0903249
+pip_time3:0.101343
+pip_time0:0.119526
+pip_time1:0.161223
+pip_time2:0.0904729
+pip_time3:0.102303
+pip_time0:0.123326
+pip_time1:0.160207
+pip_time2:0.0888252
+pip_time3:0.107125
+pip_time0:0.118823
+pip_time1:0.161836
+pip_time2:0.0881619
+pip_time3:0.102667
+pip_time0:0.117008
+pip_time1:0.161188
+pip_time2:0.08864
+pip_time3:0.102666
+pip_time0:0.119522
+pip_time1:0.163645
+pip_time2:0.091331
+pip_time3:0.101356
+pip_time0:0.11894
+pip_time1:0.162132
+pip_time2:0.0904281
+pip_time3:0.102564
+pip_time0:0.117398
+pip_time1:0.160603
+pip_time2:0.0906959
+pip_time3:0.100682
+pip_time0:0.120771
+pip_time1:0.160636
+pip_time2:0.090483
+pip_time3:0.101384
+pip_time0:0.118668
+pip_time1:0.160668
+pip_time2:0.0899742
+pip_time3:0.100844
+pip_time0:0.120068
+pip_time1:0.163843
+pip_time2:0.0928741
+pip_time3:0.103613
+pip_time0:0.122923
+pip_time1:0.164702
+pip_time2:0.0915051
+pip_time3:0.0999548
+pip_time0:0.12114
+pip_time1:0.168202
+pip_time2:0.08886
+pip_time3:0.10307
+pip_time0:0.115938
+pip_time1:0.161274
+pip_time2:0.0896759
+pip_time3:0.101173
+pip_time0:0.118251
+pip_time1:0.162164
+pip_time2:0.0898581
+pip_time3:0.102157
+pip_time0:0.118699
+pip_time1:0.161192
+pip_time2:0.09045
+pip_time3:0.101486
+pip_time0:0.118883
+pip_time1:0.162149
+pip_time2:0.0900531
+pip_time3:0.102378
+pip_time0:0.120936
+pip_time1:0.160958
+pip_time2:0.0902309
+pip_time3:0.101117
+pip_time0:0.119094
+pip_time1:0.16514
+pip_time2:0.090441
+pip_time3:0.10261
+pip_time0:0.118194
+pip_time1:0.163063
+pip_time2:0.0890999
+pip_time3:0.102184
+pip_time0:0.117737
+pip_time1:0.161569
+pip_time2:0.0894358
+pip_time3:0.101449
+pip_time0:0.118623
+pip_time1:0.161225
+pip_time2:0.091258
+pip_time3:0.101865
+pip_time0:0.119051
+pip_time1:0.160358
+pip_time2:0.089503
+pip_time3:0.101555
+pip_time0:0.122543
+pip_time1:0.160252
+pip_time2:0.09024
+pip_time3:0.101695
+pip_time0:0.119177
+pip_time1:0.160946
+pip_time2:0.0904691
+pip_time3:0.10172
+pip_time0:0.118506
+pip_time1:0.162678
+pip_time2:0.0937281
+pip_time3:0.103534
+pip_time0:0.117044
+pip_time1:0.16111
+pip_time2:0.0875878
+pip_time3:0.102707
+pip_time0:0.11699
+pip_time1:0.161192
+pip_time2:0.0901692
+pip_time3:0.101976
+pip_time0:0.117847
+pip_time1:0.161694
+pip_time2:0.0902159
+pip_time3:0.104564
+pip_time0:0.12141
+pip_time1:0.159511
+pip_time2:0.0884471
+pip_time3:0.107744
+pip_time0:0.115717
+pip_time1:0.159838
+pip_time2:0.0890551
+pip_time3:0.102148
+pip_time0:0.118057
+pip_time1:0.160223
+pip_time2:0.090466
+pip_time3:0.102581
+pip_time0:0.117459
+pip_time1:0.160913
+pip_time2:0.0899119
+pip_time3:0.101903
+pip_time0:0.120105
+pip_time1:0.162374
+pip_time2:0.0902278
+pip_time3:0.102107
+pip_time0:0.118715
+pip_time1:0.160374
+pip_time2:0.090574
+pip_time3:0.10186
+pip_time0:0.121868
+pip_time1:0.161127
+pip_time2:0.0899911
+pip_time3:0.10509
+pip_time0:0.12055
+pip_time1:0.165732
+pip_time2:0.090332
+pip_time3:0.100208
+pip_time0:0.116946
+pip_time1:0.16238
+pip_time2:0.088279
+pip_time3:0.103533
+pip_time0:0.115381
+pip_time1:0.159182
+pip_time2:0.088845
+pip_time3:0.101356
+pip_time0:0.119018
+pip_time1:0.161127
+pip_time2:0.0906541
+pip_time3:0.099303
+pip_time0:0.117886
+pip_time1:0.162217
+pip_time2:0.08986
+pip_time3:0.100121
+pip_time0:0.116196
+pip_time1:0.160528
+pip_time2:0.089777
+pip_time3:0.101998
+pip_time0:0.120029
+pip_time1:0.161872
+pip_time2:0.0895278
+pip_time3:0.100029
+pip_time0:0.116441
+pip_time1:0.158859
+pip_time2:0.0892429
+pip_time3:0.102861
+pip_time0:0.116808
+pip_time1:0.162726
+pip_time2:0.0885019
+pip_time3:0.102857
+pip_time0:0.117136
+pip_time1:0.160746
+pip_time2:0.090698
+pip_time3:0.102829
+pip_time0:0.118072
+pip_time1:0.161348
+pip_time2:0.0900719
+pip_time3:0.100535
+pip_time0:0.118421
+pip_time1:0.160109
+pip_time2:0.090621
+pip_time3:0.0995638
+pip_time0:0.119417
+pip_time1:0.164063
+pip_time2:0.0896509
+pip_time3:0.099946
+pip_time0:0.119397
+pip_time1:0.161414
+pip_time2:0.091651
+pip_time3:0.100411
+pip_time0:0.11905
+pip_time1:0.161846
+pip_time2:0.090389
+pip_time3:0.100339
+pip_time0:0.118768
+pip_time1:0.162093
+pip_time2:0.0903358
+pip_time3:0.100596
+pip_time0:0.123908
+pip_time1:0.159734
+pip_time2:0.0904632
+pip_time3:0.103398
+pip_time0:0.117328
+pip_time1:0.160846
+pip_time2:0.0936241
+pip_time3:0.102703
+pip_time0:0.116602
+pip_time1:0.160483
+pip_time2:0.0969949
+pip_time3:0.103743
+pip_time0:0.12198
+pip_time1:0.168229
+pip_time2:0.0908339
+pip_time3:0.104831
+pip_time0:0.117537
+pip_time1:0.160255
+pip_time2:0.088583
+pip_time3:0.101946
+pip_time0:0.118055
+pip_time1:0.160202
+pip_time2:0.0915868
+pip_time3:0.100936
+pip_time0:0.118598
+pip_time1:0.160245
+pip_time2:0.090255
+pip_time3:0.099864
+pip_time0:0.118954
+pip_time1:0.162359
+pip_time2:0.090528
+pip_time3:0.0991631
+pip_time0:0.118964
+pip_time1:0.16462
+pip_time2:0.093008
+pip_time3:0.104499
+pip_time0:0.120121
+pip_time1:0.15849
+pip_time2:0.0898869
+pip_time3:0.102043
+pip_time0:0.118672
+pip_time1:0.16328
+pip_time2:0.0896358
+pip_time3:0.10052
+pip_time0:0.119452
+pip_time1:0.161669
+pip_time2:0.091419
+pip_time3:0.101304
+pip_time0:0.119256
+pip_time1:0.160131
+pip_time2:0.0897911
+pip_time3:0.0998769
+pip_time0:0.120129
+pip_time1:0.161033
+pip_time2:0.0899951
+pip_time3:0.099251
+pip_time0:0.118901
+pip_time1:0.164554
+pip_time2:0.0959971
+pip_time3:0.103554
+pip_time0:0.119185
+pip_time1:0.163033
+pip_time2:0.088098
+pip_time3:0.1016
+pip_time0:0.117948
+pip_time1:0.161579
+pip_time2:0.0866809
+pip_time3:0.101776
+pip_time0:0.116607
+pip_time1:0.161072
+pip_time2:0.0898759
+pip_time3:0.100303
+pip_time0:0.119173
+pip_time1:0.160379
+pip_time2:0.0908129
+pip_time3:0.0998509
+pip_time0:0.119525
+pip_time1:0.163417
+pip_time2:0.0903311
+pip_time3:0.10018
+pip_time0:0.119508
+pip_time1:0.160821
+pip_time2:0.090332
+pip_time3:0.101298
+pip_time0:0.118357
+pip_time1:0.160865
+pip_time2:0.0877841
+pip_time3:0.102848
+pip_time0:0.118801
+pip_time1:0.160846
+pip_time2:0.086977
+pip_time3:0.102207
+pip_time0:0.114821
+pip_time1:0.161237
+pip_time2:0.0893581
+pip_time3:0.0999351
+pip_time0:0.119208
+pip_time1:0.16406
+pip_time2:0.0900431
+pip_time3:0.0996859
+pip_time0:0.11976
+pip_time1:0.161307
+pip_time2:0.0902879
+pip_time3:0.099766
+pip_time0:0.118727
+pip_time1:0.163355
+pip_time2:0.090668
+pip_time3:0.100096
+pip_time0:0.118231
+pip_time1:0.163661
+pip_time2:0.0904419
+pip_time3:0.103417
+pip_time0:0.117123
+pip_time1:0.15872
+pip_time2:0.088563
+pip_time3:0.100814
+pip_time0:0.118629
+pip_time1:0.163375
+pip_time2:0.0899858
+pip_time3:0.100681
+pip_time0:0.11916
+pip_time1:0.164187
+pip_time2:0.0900209
+pip_time3:0.100012
+pip_time0:0.118951
+pip_time1:0.16239
+pip_time2:0.090137
+pip_time3:0.098927
+pip_time0:0.116399
+pip_time1:0.161229
+pip_time2:0.0879381
+pip_time3:0.102247
+pip_time0:0.115497
+pip_time1:0.159146
+pip_time2:0.0901291
+pip_time3:0.100483
+pip_time0:0.118676
+pip_time1:0.160943
+pip_time2:0.090374
+pip_time3:0.0997012
+pip_time0:0.120445
+pip_time1:0.159818
+pip_time2:0.090842
+pip_time3:0.0993681
+pip_time0:0.118336
+pip_time1:0.162228
+pip_time2:0.0909059
+pip_time3:0.0992479
+pip_time0:0.121259
+pip_time1:0.163881
+pip_time2:0.0902851
+pip_time3:0.100121
+pip_time0:0.122821
+pip_time1:0.159771
+pip_time2:0.0894239
+pip_time3:0.100067
+pip_time0:0.118357
+pip_time1:0.163004
+pip_time2:0.0906341
+pip_time3:0.100499
+pip_time0:0.120391
+pip_time1:0.16364
+pip_time2:0.0896039
+pip_time3:0.100182
+pip_time0:0.119129
+pip_time1:0.161326
+pip_time2:0.0906971
+pip_time3:0.099951
+pip_time0:0.12018
+pip_time1:0.162143
+pip_time2:0.0904119
+pip_time3:0.0997639
+pip_time0:0.120196
+pip_time1:0.163703
+pip_time2:0.0905368
+pip_time3:0.105822
+pip_time0:0.11806
+pip_time1:0.158794
+pip_time2:0.090003
+pip_time3:0.100603
+pip_time0:0.11939
+pip_time1:0.161415
+pip_time2:0.092288
+pip_time3:0.102051
+pip_time0:0.117875
+pip_time1:0.16309
+pip_time2:0.0923188
+pip_time3:0.10237
+pip_time0:0.116861
+pip_time1:0.160298
+pip_time2:0.089072
+pip_time3:0.100713
+pip_time0:0.117523
+pip_time1:0.16228
+pip_time2:0.0899489
+pip_time3:0.100739
+pip_time0:0.118934
+pip_time1:0.162686
+pip_time2:0.09038
+pip_time3:0.100628
+pip_time0:0.119313
+pip_time1:0.159717
+pip_time2:0.09074
+pip_time3:0.103563
+pip_time0:0.11833
+pip_time1:0.162313
+pip_time2:0.0909319
+pip_time3:0.100617
+pip_time0:0.118599
+pip_time1:0.164563
+pip_time2:0.0904548
+pip_time3:0.100433
+pip_time0:0.119315
+pip_time1:0.163344
+pip_time2:0.090297
+pip_time3:0.100075
+pip_time0:0.118207
+pip_time1:0.162641
+pip_time2:0.0915439
+pip_time3:0.099196
+pip_time0:0.118625
+pip_time1:0.161091
+pip_time2:0.0904691
+pip_time3:0.100088
+pip_time0:0.120803
+pip_time1:0.16281
+pip_time2:0.0915048
+pip_time3:0.100845
+pip_time0:0.121297
+pip_time1:0.163252
+pip_time2:0.08971
+pip_time3:0.100111
+pip_time0:0.119655
+pip_time1:0.16436
+pip_time2:0.0894401
+pip_time3:0.100923
+pip_time0:0.118301
+pip_time1:0.16764
+pip_time2:0.0871699
+pip_time3:0.102368
+pip_time0:0.115833
+pip_time1:0.160222
+pip_time2:0.090842
+pip_time3:0.0994742
+pip_time0:0.119731
+pip_time1:0.160832
+pip_time2:0.090266
+pip_time3:0.100203
+pip_time0:0.118717
+pip_time1:0.163367
+pip_time2:0.090111
+pip_time3:0.10131
+pip_time0:0.121671
+pip_time1:0.159822
+pip_time2:0.0906839
+pip_time3:0.100074
+pip_time0:0.120003
+pip_time1:0.162731
+pip_time2:0.09003
+pip_time3:0.100032
+--------------------finish algorithm !
+all_epoch_time: 0.469703
+max train acc: 0
+max val acc: 0
+max test acc: 0
+exec_time=240.758675(s)

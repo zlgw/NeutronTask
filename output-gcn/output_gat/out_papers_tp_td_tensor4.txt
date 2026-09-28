@@ -1,0 +1,284 @@
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+algorithm	:	GATDoubleDecouplePipelineTensor
+vertices	:	111059956
+epochs		:	201
+layers		:	128-128-128-128-57
+fanout		:	
+batch_size		:	0
+edge_file	:	/home/hdd2/liuyx/nts_partition_data/ogbn-papers/papers100m.edge
+feature_file	:	/home/hdd2/liuyx/nts_partition_data/ogbn-papers/papers100m.feat
+label_file	:	/home/hdd2/liuyx/nts_partition_data/ogbn-papers/papers100m.label
+mask_file	:	/home/hdd2/liuyx/nts_partition_data/ogbn-papers/papers100m.mask
+proc_overlap	:	0
+proc_local	:	0
+proc_cuda	:	0
+proc_rep	:	0
+lock_free	:	1
+optim_kernel	:	0
+learn_rate	:	0.015
+weight_decay	:	0.0005
+decay_rate	:	0.97
+decay_epoch	:	100
+drop_rate	:	0.5
+------------------input info--------------
+2026-04-14 11:12:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:99:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - gpu num: 2
+2026-04-14 11:12:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:105:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - if resourse_decoupled: 1
+2026-04-14 11:12:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:112:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - pipeline num: 32
+NeutronStar::Preprocessing[Generate Full Replicated Graph Topo]
+------------------finish graph preprocessing--------------
+
+read_finish
+edge file path : /home/hdd2/liuyx/nts_partition_data/ogbn-papers/papers100m.edge
+split path : /home/hdd2/liuyx/nts_partition_data/ogbn-papers/split_edge/partition.info
+ lalalal 0 3470624
+ lalalal 1 3470624
+ lalalal 2 3470624
+ lalalal 3 3470624
+ lalalal 4 3470624
+ lalalal 5 3470624
+ lalalal 6 3470624
+ lalalal 7 3470624
+ lalalal 8 3470624
+ lalalal 9 3470624
+ lalalal 10 3470624
+ lalalal 11 3470624
+ lalalal 12 3470624
+ lalalal 13 3470624
+ lalalal 14 3470624
+ lalalal 15 3470624
+ lalalal 16 3470624
+ lalalal 17 3470624
+ lalalal 18 3470624
+ lalalal 19 3470624
+ lalalal 20 3470623
+ lalalal 21 3470623
+ lalalal 22 3470623
+ lalalal 23 3470623
+ lalalal 24 3470623
+ lalalal 25 3470623
+ lalalal 26 3470623
+ lalalal 27 3470623
+ lalalal 28 3470623
+ lalalal 29 3470623
+ lalalal 30 3470623
+ lalalal 31 3470623
+vtx size : 32
+partition offset : 0 3470624 6941248 10411872 13882496 17353120 20823744 24294368 27764992 31235616 34706240 38176864 41647488 45118112 48588736 52059360 55529984 59000608 62471232 65941856 69412480 72883103 76353726 79824349 83294972 86765595 90236218 93706841 97177464 100648087 104118710 107589333 111059956
+-------------------------------------chunk id : 0  
+		  owned edges:37141788, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 1  
+		  owned edges:34911045, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 2  
+		  owned edges:49483674, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 3  
+		  owned edges:68958370, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 4  
+		  owned edges:82022810, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 5  
+		  owned edges:91304527, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 6  
+		  owned edges:91042132, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 7  
+		  owned edges:91564908, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 8  
+		  owned edges:91298066, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 9  
+		  owned edges:91689400, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 10  
+		  owned edges:91557849, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 11  
+		  owned edges:91110120, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 12  
+		  owned edges:91539652, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 13  
+		  owned edges:122311936, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 14  
+		  owned edges:123021821, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 15  
+		  owned edges:95314397, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 16  
+		  owned edges:29821370, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 17  
+		  owned edges:30659671, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 18  
+		  owned edges:34791966, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 19  
+		  owned edges:21391120, owned vertices:3470624
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 20  
+		  owned edges:24808323, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 21  
+		  owned edges:19481474, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 22  
+		  owned edges:18363854, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 23  
+		  owned edges:18430783, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 24  
+		  owned edges:15170854, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 25  
+		  owned edges:7353412, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 26  
+		  owned edges:7322950, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 27  
+		  owned edges:7324451, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 28  
+		  owned edges:7330522, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 29  
+		  owned edges:11834811, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 30  
+		  owned edges:9434031, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 31  
+		  owned edges:7893785, owned vertices:3470623
+finish generate partition subgraphs
+finish partition to chunks
+2026-04-14 12:17:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:run_decoupled_version] INFO  - GNNmini::[decoupled.GPU.APPNPimpl] running [201] Epoches
+
+2026-04-14 12:17:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:694:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:6.70092
+2026-04-14 12:17:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:694:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.810976
+2026-04-14 12:17:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:694:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   PID 1330897 RUNNING AT gpunode1
+=   EXIT CODE: 134
+=   CLEANING UP REMAINING PROCESSES
+=   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
+===================================================================================
+YOUR APPLICATION TERMINATED WITH THE EXIT STRING: Aborted (signal 6)
+This typically refers to a problem with your application.
+Please see the FAQ page for debugging suggestions

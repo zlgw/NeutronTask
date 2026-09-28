@@ -1,0 +1,2544 @@
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+not supported configure
+algorithm	:	GATDoubleDecouplePipelineTensor
+vertices	:	2449029
+epochs		:	201
+layers		:	100-256-15
+fanout		:	
+batch_size		:	0
+edge_file	:	/home/hdd/liuyx/nts_data/reorder/ogbn-products/reorder.edge.self
+feature_file	:	/home/hdd/liuyx/nts_data/reorder/ogbn-products/reorder.featuretable
+label_file	:	/home/hdd/liuyx/nts_data/reorder/ogbn-products/reorder.labeltable
+mask_file	:	/home/hdd/liuyx/nts_data/reorder/ogbn-products/reorder.mask
+proc_overlap	:	0
+proc_local	:	0
+proc_cuda	:	0
+proc_rep	:	0
+lock_free	:	1
+optim_kernel	:	0
+learn_rate	:	0.015
+weight_decay	:	0.0005
+decay_rate	:	0.97
+decay_epoch	:	100
+drop_rate	:	0.5
+------------------input info--------------
+2026-04-27 16:46:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:100:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - gpu num: 2
+2026-04-27 16:46:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:106:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - if resourse_decoupled: 1
+2026-04-27 16:46:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:113:GAT_Double_Decouple_pipeline_Tensor_impl] INFO  - pipeline num: 4
+NeutronStar::Preprocessing[Generate Full Replicated Graph Topo]
+------------------finish graph preprocessing--------------
+
+read_finish
+edge file path : /home/hdd/liuyx/nts_data/reorder/ogbn-products/reorder.edge.self
+split path : /home/hdd/liuyx/nts_data/reorder/ogbn-products/split_edge/partition.info
+ lalalal 0 537890
+ lalalal 1 836842
+ lalalal 2 532879
+ lalalal 3 541418
+vtx size : 4
+partition offset : 0 537890 1374732 1907611 2449029
+-------------------------------------chunk id : 0  
+		  owned edges:31235583, owned vertices:537890
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 1  
+		  owned edges:45718050, owned vertices:836842
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 2  
+		  owned edges:20543868, owned vertices:532879
+finish generate partition subgraphs
+finish partition to chunks
+-------------------------------------chunk id : 3  
+		  owned edges:28669552, owned vertices:541418
+finish generate partition subgraphs
+finish partition to chunks
+2026-04-27 16:48:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:630:run_decoupled_version] INFO  - GNNmini::[decoupled.GPU.APPNPimpl] running [201] Epoches
+
+2026-04-27 16:48:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:1.28653
+2026-04-27 16:48:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293031
+2026-04-27 16:48:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154587
+2026-04-27 16:48:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186902
+2026-04-27 16:48:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256823
+2026-04-27 16:48:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.302755
+2026-04-27 16:48:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154487
+2026-04-27 16:48:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18629
+2026-04-27 16:48:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256737
+2026-04-27 16:48:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.295201
+2026-04-27 16:48:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154611
+2026-04-27 16:48:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187224
+2026-04-27 16:48:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256425
+2026-04-27 16:48:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29833
+2026-04-27 16:48:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.159088
+2026-04-27 16:48:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187144
+2026-04-27 16:48:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25318
+2026-04-27 16:48:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.298913
+2026-04-27 16:48:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.160219
+2026-04-27 16:48:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.199144
+2026-04-27 16:48:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.257276
+2026-04-27 16:48:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.300272
+2026-04-27 16:48:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157839
+2026-04-27 16:48:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.191207
+2026-04-27 16:48:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256488
+2026-04-27 16:48:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.298391
+2026-04-27 16:48:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.167277
+2026-04-27 16:48:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.1901
+2026-04-27 16:48:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25632
+2026-04-27 16:48:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.304676
+2026-04-27 16:48:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157598
+2026-04-27 16:48:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.194596
+2026-04-27 16:48:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.257109
+2026-04-27 16:48:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297519
+2026-04-27 16:48:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.16305
+2026-04-27 16:48:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.189515
+2026-04-27 16:48:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256187
+2026-04-27 16:48:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.309265
+2026-04-27 16:48:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157596
+2026-04-27 16:48:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.191382
+2026-04-27 16:48:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25251
+2026-04-27 16:48:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291748
+2026-04-27 16:48:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155159
+2026-04-27 16:48:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186594
+2026-04-27 16:48:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.258313
+2026-04-27 16:48:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293104
+2026-04-27 16:48:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153679
+2026-04-27 16:48:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186293
+2026-04-27 16:48:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252638
+2026-04-27 16:48:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292199
+2026-04-27 16:48:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154672
+2026-04-27 16:48:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185579
+2026-04-27 16:48:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.254412
+2026-04-27 16:48:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291689
+2026-04-27 16:48:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153668
+2026-04-27 16:48:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187263
+2026-04-27 16:48:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.246359
+2026-04-27 16:48:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292165
+2026-04-27 16:48:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154311
+2026-04-27 16:48:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185947
+2026-04-27 16:48:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.251922
+2026-04-27 16:48:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291603
+2026-04-27 16:48:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15459
+2026-04-27 16:48:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185845
+2026-04-27 16:48:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252408
+2026-04-27 16:48:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.299216
+2026-04-27 16:48:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154066
+2026-04-27 16:48:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187368
+2026-04-27 16:48:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252872
+2026-04-27 16:48:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293668
+2026-04-27 16:48:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155738
+2026-04-27 16:48:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186189
+2026-04-27 16:48:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256737
+2026-04-27 16:48:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.296294
+2026-04-27 16:48:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153612
+2026-04-27 16:48:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187928
+2026-04-27 16:48:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253072
+2026-04-27 16:48:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29366
+2026-04-27 16:48:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.165239
+2026-04-27 16:48:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18529
+2026-04-27 16:48:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253664
+2026-04-27 16:48:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.300268
+2026-04-27 16:48:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15409
+2026-04-27 16:48:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186889
+2026-04-27 16:48:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.250594
+2026-04-27 16:48:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292496
+2026-04-27 16:48:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154961
+2026-04-27 16:48:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18963
+2026-04-27 16:48:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.261813
+2026-04-27 16:48:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292544
+2026-04-27 16:48:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154579
+2026-04-27 16:48:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186325
+2026-04-27 16:48:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253548
+2026-04-27 16:48:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293563
+2026-04-27 16:48:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154567
+2026-04-27 16:48:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186533
+2026-04-27 16:48:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.259894
+2026-04-27 16:48:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291894
+2026-04-27 16:48:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154974
+2026-04-27 16:48:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185439
+2026-04-27 16:48:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.249569
+2026-04-27 16:48:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292689
+2026-04-27 16:48:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153506
+2026-04-27 16:48:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187521
+2026-04-27 16:48:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255203
+2026-04-27 16:48:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.300797
+2026-04-27 16:48:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155886
+2026-04-27 16:48:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185634
+2026-04-27 16:48:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.26102
+2026-04-27 16:48:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294983
+2026-04-27 16:48:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153954
+2026-04-27 16:48:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187181
+2026-04-27 16:48:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.259171
+2026-04-27 16:48:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293204
+2026-04-27 16:48:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155159
+2026-04-27 16:48:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185952
+2026-04-27 16:48:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253579
+2026-04-27 16:48:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29172
+2026-04-27 16:48:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.161748
+2026-04-27 16:48:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187158
+2026-04-27 16:48:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.251628
+2026-04-27 16:48:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292203
+2026-04-27 16:48:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15459
+2026-04-27 16:48:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.190331
+2026-04-27 16:48:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.248147
+2026-04-27 16:48:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.296953
+2026-04-27 16:48:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154155
+2026-04-27 16:48:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.189695
+2026-04-27 16:48:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252744
+2026-04-27 16:48:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29249
+2026-04-27 16:49:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.159074
+2026-04-27 16:49:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.193053
+2026-04-27 16:49:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253054
+2026-04-27 16:49:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292417
+2026-04-27 16:49:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.165364
+2026-04-27 16:49:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.200801
+2026-04-27 16:49:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.27046
+2026-04-27 16:49:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.31228
+2026-04-27 16:49:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.162743
+2026-04-27 16:49:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.195925
+2026-04-27 16:49:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.26161
+2026-04-27 16:49:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294761
+2026-04-27 16:49:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15467
+2026-04-27 16:49:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185423
+2026-04-27 16:49:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260198
+2026-04-27 16:49:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294164
+2026-04-27 16:49:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153621
+2026-04-27 16:49:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.194305
+2026-04-27 16:49:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252906
+2026-04-27 16:49:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292398
+2026-04-27 16:49:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154988
+2026-04-27 16:49:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185059
+2026-04-27 16:49:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256973
+2026-04-27 16:49:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.303175
+2026-04-27 16:49:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154073
+2026-04-27 16:49:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187121
+2026-04-27 16:49:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.258014
+2026-04-27 16:49:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.295851
+2026-04-27 16:49:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154994
+2026-04-27 16:49:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186507
+2026-04-27 16:49:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260144
+2026-04-27 16:49:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.290774
+2026-04-27 16:49:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.163708
+2026-04-27 16:49:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18759
+2026-04-27 16:49:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252601
+2026-04-27 16:49:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.299534
+2026-04-27 16:49:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156571
+2026-04-27 16:49:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.189086
+2026-04-27 16:49:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.261593
+2026-04-27 16:49:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.307912
+2026-04-27 16:49:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156264
+2026-04-27 16:49:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.191722
+2026-04-27 16:49:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.258667
+2026-04-27 16:49:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.296917
+2026-04-27 16:49:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.164618
+2026-04-27 16:49:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.189551
+2026-04-27 16:49:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.250328
+2026-04-27 16:49:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.301208
+2026-04-27 16:49:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156163
+2026-04-27 16:49:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.19097
+2026-04-27 16:49:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.266072
+2026-04-27 16:49:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297726
+2026-04-27 16:49:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.166903
+2026-04-27 16:49:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.189798
+2026-04-27 16:49:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.268433
+2026-04-27 16:49:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29549
+2026-04-27 16:49:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156832
+2026-04-27 16:49:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.193731
+2026-04-27 16:49:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252327
+2026-04-27 16:49:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293672
+2026-04-27 16:49:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.152801
+2026-04-27 16:49:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.194142
+2026-04-27 16:49:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252145
+2026-04-27 16:49:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29226
+2026-04-27 16:49:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154617
+2026-04-27 16:49:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.183829
+2026-04-27 16:49:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253252
+2026-04-27 16:49:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291165
+2026-04-27 16:49:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.152814
+2026-04-27 16:49:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185664
+2026-04-27 16:49:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.254608
+2026-04-27 16:49:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291896
+2026-04-27 16:49:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153913
+2026-04-27 16:49:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186378
+2026-04-27 16:49:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.258435
+2026-04-27 16:49:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.289208
+2026-04-27 16:49:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153896
+2026-04-27 16:49:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185586
+2026-04-27 16:49:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252147
+2026-04-27 16:49:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.290812
+2026-04-27 16:49:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157679
+2026-04-27 16:49:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186631
+2026-04-27 16:49:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253101
+2026-04-27 16:49:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292088
+2026-04-27 16:49:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154672
+2026-04-27 16:49:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.184499
+2026-04-27 16:49:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.251933
+2026-04-27 16:49:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.298423
+2026-04-27 16:49:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15287
+2026-04-27 16:49:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187734
+2026-04-27 16:49:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252421
+2026-04-27 16:49:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291446
+2026-04-27 16:49:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157538
+2026-04-27 16:49:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18724
+2026-04-27 16:49:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253319
+2026-04-27 16:49:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.289641
+2026-04-27 16:49:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154096
+2026-04-27 16:49:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.184818
+2026-04-27 16:49:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.257583
+2026-04-27 16:49:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.295016
+2026-04-27 16:49:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154158
+2026-04-27 16:49:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185416
+2026-04-27 16:49:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260766
+2026-04-27 16:49:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.290875
+2026-04-27 16:49:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153321
+2026-04-27 16:49:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185783
+2026-04-27 16:49:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25035
+2026-04-27 16:49:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291275
+2026-04-27 16:49:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153144
+2026-04-27 16:49:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.189204
+2026-04-27 16:49:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.265294
+2026-04-27 16:49:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.302355
+2026-04-27 16:49:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154652
+2026-04-27 16:49:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185305
+2026-04-27 16:49:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256737
+2026-04-27 16:49:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297191
+2026-04-27 16:49:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.152136
+2026-04-27 16:49:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186496
+2026-04-27 16:49:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260183
+2026-04-27 16:49:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.289715
+2026-04-27 16:49:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154187
+2026-04-27 16:49:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.184216
+2026-04-27 16:49:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.251621
+2026-04-27 16:49:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.288784
+2026-04-27 16:49:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.16633
+2026-04-27 16:49:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18562
+2026-04-27 16:49:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.250879
+2026-04-27 16:49:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.305488
+2026-04-27 16:49:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15367
+2026-04-27 16:49:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185214
+2026-04-27 16:49:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253227
+2026-04-27 16:49:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293755
+2026-04-27 16:49:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153668
+2026-04-27 16:49:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186188
+2026-04-27 16:49:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260964
+2026-04-27 16:49:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.302294
+2026-04-27 16:49:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.172491
+2026-04-27 16:49:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.191986
+2026-04-27 16:49:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252107
+2026-04-27 16:49:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.30199
+2026-04-27 16:49:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.158394
+2026-04-27 16:49:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.200135
+2026-04-27 16:49:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.257138
+2026-04-27 16:49:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.299613
+2026-04-27 16:49:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.167673
+2026-04-27 16:49:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185906
+2026-04-27 16:49:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253041
+2026-04-27 16:49:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.290475
+2026-04-27 16:49:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153458
+2026-04-27 16:49:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.184614
+2026-04-27 16:49:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.257046
+2026-04-27 16:49:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291541
+2026-04-27 16:49:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153129
+2026-04-27 16:49:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.195207
+2026-04-27 16:49:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256778
+2026-04-27 16:49:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.300227
+2026-04-27 16:49:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.160236
+2026-04-27 16:49:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.19584
+2026-04-27 16:49:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260263
+2026-04-27 16:49:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.304771
+2026-04-27 16:49:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.158357
+2026-04-27 16:49:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.199863
+2026-04-27 16:49:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25779
+2026-04-27 16:49:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.299825
+2026-04-27 16:49:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.159309
+2026-04-27 16:49:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.191287
+2026-04-27 16:49:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.259103
+2026-04-27 16:49:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.3127
+2026-04-27 16:49:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.163206
+2026-04-27 16:49:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.192173
+2026-04-27 16:49:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260981
+2026-04-27 16:49:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.299028
+2026-04-27 16:49:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.160576
+2026-04-27 16:49:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.190983
+2026-04-27 16:49:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.258941
+2026-04-27 16:49:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.302055
+2026-04-27 16:49:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.158118
+2026-04-27 16:49:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188401
+2026-04-27 16:49:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.261183
+2026-04-27 16:49:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291296
+2026-04-27 16:49:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155586
+2026-04-27 16:49:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186567
+2026-04-27 16:49:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253599
+2026-04-27 16:49:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293192
+2026-04-27 16:49:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.160604
+2026-04-27 16:49:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188171
+2026-04-27 16:49:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252803
+2026-04-27 16:49:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.303534
+2026-04-27 16:49:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154664
+2026-04-27 16:49:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.19742
+2026-04-27 16:49:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253797
+2026-04-27 16:49:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29297
+2026-04-27 16:49:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.159029
+2026-04-27 16:49:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188201
+2026-04-27 16:49:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253065
+2026-04-27 16:49:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294007
+2026-04-27 16:49:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.170266
+2026-04-27 16:49:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18671
+2026-04-27 16:49:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.259712
+2026-04-27 16:49:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291714
+2026-04-27 16:49:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154105
+2026-04-27 16:49:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18686
+2026-04-27 16:49:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.251323
+2026-04-27 16:49:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294283
+2026-04-27 16:49:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154821
+2026-04-27 16:49:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188187
+2026-04-27 16:49:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.262233
+2026-04-27 16:49:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297541
+2026-04-27 16:49:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154821
+2026-04-27 16:49:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185537
+2026-04-27 16:49:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.264388
+2026-04-27 16:49:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.303847
+2026-04-27 16:49:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.158778
+2026-04-27 16:49:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.205545
+2026-04-27 16:49:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.262424
+2026-04-27 16:49:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.301468
+2026-04-27 16:49:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.158106
+2026-04-27 16:49:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.189419
+2026-04-27 16:49:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.262377
+2026-04-27 16:49:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.302381
+2026-04-27 16:49:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157037
+2026-04-27 16:49:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.190188
+2026-04-27 16:49:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.262966
+2026-04-27 16:49:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297275
+2026-04-27 16:49:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157638
+2026-04-27 16:49:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188424
+2026-04-27 16:49:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256791
+2026-04-27 16:49:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.314333
+2026-04-27 16:49:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156396
+2026-04-27 16:49:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.190801
+2026-04-27 16:49:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.265621
+2026-04-27 16:49:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.296315
+2026-04-27 16:49:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.163527
+2026-04-27 16:49:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188833
+2026-04-27 16:49:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256527
+2026-04-27 16:49:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.298917
+2026-04-27 16:49:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153118
+2026-04-27 16:49:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186184
+2026-04-27 16:49:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252295
+2026-04-27 16:49:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.296931
+2026-04-27 16:49:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154147
+2026-04-27 16:49:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.19284
+2026-04-27 16:49:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.254145
+2026-04-27 16:49:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291218
+2026-04-27 16:49:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153759
+2026-04-27 16:49:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18653
+2026-04-27 16:49:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252213
+2026-04-27 16:49:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291712
+2026-04-27 16:49:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.164197
+2026-04-27 16:49:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185473
+2026-04-27 16:49:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253276
+2026-04-27 16:49:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291876
+2026-04-27 16:49:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156834
+2026-04-27 16:49:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.195576
+2026-04-27 16:49:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256684
+2026-04-27 16:49:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292416
+2026-04-27 16:49:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154884
+2026-04-27 16:49:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186802
+2026-04-27 16:49:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253406
+2026-04-27 16:49:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291178
+2026-04-27 16:49:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155044
+2026-04-27 16:50:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.184901
+2026-04-27 16:50:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252558
+2026-04-27 16:50:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297309
+2026-04-27 16:50:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.152827
+2026-04-27 16:50:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186362
+2026-04-27 16:50:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260678
+2026-04-27 16:50:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297193
+2026-04-27 16:50:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155027
+2026-04-27 16:50:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.197433
+2026-04-27 16:50:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.28116
+2026-04-27 16:50:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.337183
+2026-04-27 16:50:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.170132
+2026-04-27 16:50:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.209452
+2026-04-27 16:50:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.266049
+2026-04-27 16:50:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.301465
+2026-04-27 16:50:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154608
+2026-04-27 16:50:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185236
+2026-04-27 16:50:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25398
+2026-04-27 16:50:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293653
+2026-04-27 16:50:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153355
+2026-04-27 16:50:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187152
+2026-04-27 16:50:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.261361
+2026-04-27 16:50:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.290433
+2026-04-27 16:50:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15477
+2026-04-27 16:50:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185699
+2026-04-27 16:50:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253283
+2026-04-27 16:50:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292229
+2026-04-27 16:50:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15771
+2026-04-27 16:50:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185919
+2026-04-27 16:50:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.251409
+2026-04-27 16:50:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291297
+2026-04-27 16:50:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156782
+2026-04-27 16:50:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18583
+2026-04-27 16:50:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.247147
+2026-04-27 16:50:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297789
+2026-04-27 16:50:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153713
+2026-04-27 16:50:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.190693
+2026-04-27 16:50:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.251825
+2026-04-27 16:50:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291552
+2026-04-27 16:50:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154478
+2026-04-27 16:50:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.202378
+2026-04-27 16:50:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260877
+2026-04-27 16:50:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.299813
+2026-04-27 16:50:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.160988
+2026-04-27 16:50:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.192198
+2026-04-27 16:50:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.264759
+2026-04-27 16:50:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.30258
+2026-04-27 16:50:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.158955
+2026-04-27 16:50:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.202138
+2026-04-27 16:50:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.259275
+2026-04-27 16:50:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.300214
+2026-04-27 16:50:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.158503
+2026-04-27 16:50:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.190722
+2026-04-27 16:50:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260174
+2026-04-27 16:50:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294433
+2026-04-27 16:50:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15463
+2026-04-27 16:50:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.198152
+2026-04-27 16:50:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25403
+2026-04-27 16:50:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291863
+2026-04-27 16:50:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155811
+2026-04-27 16:50:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185522
+2026-04-27 16:50:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256567
+2026-04-27 16:50:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.299018
+2026-04-27 16:50:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153983
+2026-04-27 16:50:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187468
+2026-04-27 16:50:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.257682
+2026-04-27 16:50:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.295504
+2026-04-27 16:50:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157979
+2026-04-27 16:50:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185575
+2026-04-27 16:50:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.26356
+2026-04-27 16:50:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29327
+2026-04-27 16:50:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.169487
+2026-04-27 16:50:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187723
+2026-04-27 16:50:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253977
+2026-04-27 16:50:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.311671
+2026-04-27 16:50:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155827
+2026-04-27 16:50:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186033
+2026-04-27 16:50:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.254287
+2026-04-27 16:50:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292408
+2026-04-27 16:50:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155623
+2026-04-27 16:50:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188672
+2026-04-27 16:50:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252948
+2026-04-27 16:50:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293047
+2026-04-27 16:50:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.159066
+2026-04-27 16:50:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187802
+2026-04-27 16:50:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255358
+2026-04-27 16:50:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297562
+2026-04-27 16:50:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155594
+2026-04-27 16:50:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187947
+2026-04-27 16:50:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.251077
+2026-04-27 16:50:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29392
+2026-04-27 16:50:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154876
+2026-04-27 16:50:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188856
+2026-04-27 16:50:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.266881
+2026-04-27 16:50:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292131
+2026-04-27 16:50:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155335
+2026-04-27 16:50:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186031
+2026-04-27 16:50:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.254463
+2026-04-27 16:50:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29509
+2026-04-27 16:50:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153591
+2026-04-27 16:50:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187338
+2026-04-27 16:50:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.259317
+2026-04-27 16:50:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29257
+2026-04-27 16:50:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156125
+2026-04-27 16:50:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.196068
+2026-04-27 16:50:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253972
+2026-04-27 16:50:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293673
+2026-04-27 16:50:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154276
+2026-04-27 16:50:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18756
+2026-04-27 16:50:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.266094
+2026-04-27 16:50:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.311396
+2026-04-27 16:50:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155192
+2026-04-27 16:50:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18623
+2026-04-27 16:50:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.273123
+2026-04-27 16:50:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294081
+2026-04-27 16:50:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.162954
+2026-04-27 16:50:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187527
+2026-04-27 16:50:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253422
+2026-04-27 16:50:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297282
+2026-04-27 16:50:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15544
+2026-04-27 16:50:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186484
+2026-04-27 16:50:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.254724
+2026-04-27 16:50:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297955
+2026-04-27 16:50:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155658
+2026-04-27 16:50:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186976
+2026-04-27 16:50:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252795
+2026-04-27 16:50:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293178
+2026-04-27 16:50:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15511
+2026-04-27 16:50:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188535
+2026-04-27 16:50:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.254601
+2026-04-27 16:50:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292493
+2026-04-27 16:50:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.167344
+2026-04-27 16:50:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185967
+2026-04-27 16:50:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253748
+2026-04-27 16:50:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.299903
+2026-04-27 16:50:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155013
+2026-04-27 16:50:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.194237
+2026-04-27 16:50:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.254186
+2026-04-27 16:50:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291553
+2026-04-27 16:50:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154884
+2026-04-27 16:50:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187752
+2026-04-27 16:50:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.259939
+2026-04-27 16:50:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293881
+2026-04-27 16:50:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156414
+2026-04-27 16:50:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188348
+2026-04-27 16:50:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256375
+2026-04-27 16:50:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294084
+2026-04-27 16:50:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155025
+2026-04-27 16:50:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186849
+2026-04-27 16:50:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.259754
+2026-04-27 16:50:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293725
+2026-04-27 16:50:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15489
+2026-04-27 16:50:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.193417
+2026-04-27 16:50:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252911
+2026-04-27 16:50:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294361
+2026-04-27 16:50:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15537
+2026-04-27 16:50:35 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187176
+2026-04-27 16:50:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255159
+2026-04-27 16:50:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.298435
+2026-04-27 16:50:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154773
+2026-04-27 16:50:36 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187195
+2026-04-27 16:50:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.257724
+2026-04-27 16:50:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294511
+2026-04-27 16:50:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154902
+2026-04-27 16:50:37 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187779
+2026-04-27 16:50:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260161
+2026-04-27 16:50:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292086
+2026-04-27 16:50:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.163057
+2026-04-27 16:50:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186232
+2026-04-27 16:50:38 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253963
+2026-04-27 16:50:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.298881
+2026-04-27 16:50:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154216
+2026-04-27 16:50:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187835
+2026-04-27 16:50:39 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255377
+2026-04-27 16:50:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.304121
+2026-04-27 16:50:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155978
+2026-04-27 16:50:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186241
+2026-04-27 16:50:40 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255065
+2026-04-27 16:50:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29295
+2026-04-27 16:50:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153572
+2026-04-27 16:50:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187265
+2026-04-27 16:50:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253835
+2026-04-27 16:50:41 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294074
+2026-04-27 16:50:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.159119
+2026-04-27 16:50:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186431
+2026-04-27 16:50:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.258048
+2026-04-27 16:50:42 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293995
+2026-04-27 16:50:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154815
+2026-04-27 16:50:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.190894
+2026-04-27 16:50:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253529
+2026-04-27 16:50:43 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29521
+2026-04-27 16:50:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155135
+2026-04-27 16:50:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.196415
+2026-04-27 16:50:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.258123
+2026-04-27 16:50:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29708
+2026-04-27 16:50:44 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156929
+2026-04-27 16:50:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188213
+2026-04-27 16:50:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253856
+2026-04-27 16:50:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29601
+2026-04-27 16:50:45 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155899
+2026-04-27 16:50:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188742
+2026-04-27 16:50:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.250431
+2026-04-27 16:50:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292171
+2026-04-27 16:50:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156341
+2026-04-27 16:50:46 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18599
+2026-04-27 16:50:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25683
+2026-04-27 16:50:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.302164
+2026-04-27 16:50:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.1547
+2026-04-27 16:50:47 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188593
+2026-04-27 16:50:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.254902
+2026-04-27 16:50:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293655
+2026-04-27 16:50:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155231
+2026-04-27 16:50:48 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186223
+2026-04-27 16:50:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.262699
+2026-04-27 16:50:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293657
+2026-04-27 16:50:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15452
+2026-04-27 16:50:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187828
+2026-04-27 16:50:49 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253288
+2026-04-27 16:50:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293329
+2026-04-27 16:50:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15915
+2026-04-27 16:50:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18757
+2026-04-27 16:50:50 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255538
+2026-04-27 16:50:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.301391
+2026-04-27 16:50:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154977
+2026-04-27 16:50:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.195503
+2026-04-27 16:50:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253108
+2026-04-27 16:50:51 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29738
+2026-04-27 16:50:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.162573
+2026-04-27 16:50:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18916
+2026-04-27 16:50:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255666
+2026-04-27 16:50:52 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292121
+2026-04-27 16:50:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.16768
+2026-04-27 16:50:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186546
+2026-04-27 16:50:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.264068
+2026-04-27 16:50:53 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.295545
+2026-04-27 16:50:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155204
+2026-04-27 16:50:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.194747
+2026-04-27 16:50:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.266603
+2026-04-27 16:50:54 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.305065
+2026-04-27 16:50:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.173306
+2026-04-27 16:50:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.192882
+2026-04-27 16:50:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.272344
+2026-04-27 16:50:55 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.309465
+2026-04-27 16:50:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.159924
+2026-04-27 16:50:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.19793
+2026-04-27 16:50:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260359
+2026-04-27 16:50:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.301971
+2026-04-27 16:50:56 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157495
+2026-04-27 16:50:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.19633
+2026-04-27 16:50:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255956
+2026-04-27 16:50:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.299888
+2026-04-27 16:50:57 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.165641
+2026-04-27 16:50:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.190987
+2026-04-27 16:50:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260271
+2026-04-27 16:50:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.304524
+2026-04-27 16:50:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.160344
+2026-04-27 16:50:58 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.192561
+2026-04-27 16:50:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.26836
+2026-04-27 16:50:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.299735
+2026-04-27 16:50:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.159174
+2026-04-27 16:50:59 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.192244
+2026-04-27 16:51:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.264363
+2026-04-27 16:51:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.302858
+2026-04-27 16:51:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154995
+2026-04-27 16:51:00 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187774
+2026-04-27 16:51:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.259074
+2026-04-27 16:51:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294172
+2026-04-27 16:51:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.161858
+2026-04-27 16:51:01 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.196914
+2026-04-27 16:51:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.27096
+2026-04-27 16:51:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.307852
+2026-04-27 16:51:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.165855
+2026-04-27 16:51:02 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.227482
+2026-04-27 16:51:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.258811
+2026-04-27 16:51:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.298647
+2026-04-27 16:51:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156589
+2026-04-27 16:51:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187228
+2026-04-27 16:51:03 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25441
+2026-04-27 16:51:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297205
+2026-04-27 16:51:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.15543
+2026-04-27 16:51:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186711
+2026-04-27 16:51:04 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255374
+2026-04-27 16:51:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.298324
+2026-04-27 16:51:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155554
+2026-04-27 16:51:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18887
+2026-04-27 16:51:05 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253613
+2026-04-27 16:51:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291398
+2026-04-27 16:51:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155989
+2026-04-27 16:51:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185411
+2026-04-27 16:51:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255195
+2026-04-27 16:51:06 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294789
+2026-04-27 16:51:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156477
+2026-04-27 16:51:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187157
+2026-04-27 16:51:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.258877
+2026-04-27 16:51:07 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292689
+2026-04-27 16:51:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155043
+2026-04-27 16:51:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186415
+2026-04-27 16:51:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252519
+2026-04-27 16:51:08 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.294006
+2026-04-27 16:51:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157729
+2026-04-27 16:51:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.189625
+2026-04-27 16:51:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.257805
+2026-04-27 16:51:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.298811
+2026-04-27 16:51:09 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155186
+2026-04-27 16:51:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186001
+2026-04-27 16:51:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.258201
+2026-04-27 16:51:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.296852
+2026-04-27 16:51:10 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154796
+2026-04-27 16:51:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187676
+2026-04-27 16:51:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.250355
+2026-04-27 16:51:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297969
+2026-04-27 16:51:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157924
+2026-04-27 16:51:11 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.189591
+2026-04-27 16:51:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.26823
+2026-04-27 16:51:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.308541
+2026-04-27 16:51:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.156775
+2026-04-27 16:51:12 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.191056
+2026-04-27 16:51:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.269984
+2026-04-27 16:51:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29717
+2026-04-27 16:51:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.161904
+2026-04-27 16:51:13 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185555
+2026-04-27 16:51:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253796
+2026-04-27 16:51:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291416
+2026-04-27 16:51:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155526
+2026-04-27 16:51:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.184764
+2026-04-27 16:51:14 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252909
+2026-04-27 16:51:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.298481
+2026-04-27 16:51:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155022
+2026-04-27 16:51:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186403
+2026-04-27 16:51:15 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253234
+2026-04-27 16:51:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.30072
+2026-04-27 16:51:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157097
+2026-04-27 16:51:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186856
+2026-04-27 16:51:16 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25312
+2026-04-27 16:51:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292154
+2026-04-27 16:51:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154291
+2026-04-27 16:51:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186624
+2026-04-27 16:51:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252656
+2026-04-27 16:51:17 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.290967
+2026-04-27 16:51:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.157145
+2026-04-27 16:51:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185234
+2026-04-27 16:51:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.255374
+2026-04-27 16:51:18 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.290958
+2026-04-27 16:51:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154017
+2026-04-27 16:51:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187188
+2026-04-27 16:51:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.254655
+2026-04-27 16:51:19 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292394
+2026-04-27 16:51:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154229
+2026-04-27 16:51:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188335
+2026-04-27 16:51:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.25335
+2026-04-27 16:51:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.290933
+2026-04-27 16:51:20 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153922
+2026-04-27 16:51:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185541
+2026-04-27 16:51:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253079
+2026-04-27 16:51:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29621
+2026-04-27 16:51:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153289
+2026-04-27 16:51:21 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186368
+2026-04-27 16:51:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.261102
+2026-04-27 16:51:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.293905
+2026-04-27 16:51:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155148
+2026-04-27 16:51:22 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.18407
+2026-04-27 16:51:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.257844
+2026-04-27 16:51:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291551
+2026-04-27 16:51:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153038
+2026-04-27 16:51:23 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186381
+2026-04-27 16:51:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253076
+2026-04-27 16:51:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.292885
+2026-04-27 16:51:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154794
+2026-04-27 16:51:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185184
+2026-04-27 16:51:24 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253009
+2026-04-27 16:51:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297255
+2026-04-27 16:51:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153467
+2026-04-27 16:51:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185785
+2026-04-27 16:51:25 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252377
+2026-04-27 16:51:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.297177
+2026-04-27 16:51:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155129
+2026-04-27 16:51:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.188639
+2026-04-27 16:51:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253254
+2026-04-27 16:51:26 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.289873
+2026-04-27 16:51:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.155894
+2026-04-27 16:51:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186299
+2026-04-27 16:51:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253051
+2026-04-27 16:51:27 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.290372
+2026-04-27 16:51:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.16561
+2026-04-27 16:51:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.187433
+2026-04-27 16:51:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.253475
+2026-04-27 16:51:28 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.290774
+2026-04-27 16:51:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154224
+2026-04-27 16:51:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.184641
+2026-04-27 16:51:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.260443
+2026-04-27 16:51:29 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291137
+2026-04-27 16:51:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153041
+2026-04-27 16:51:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.195412
+2026-04-27 16:51:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252113
+2026-04-27 16:51:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29113
+2026-04-27 16:51:30 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.154623
+2026-04-27 16:51:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185025
+2026-04-27 16:51:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.266795
+2026-04-27 16:51:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.301488
+2026-04-27 16:51:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153582
+2026-04-27 16:51:31 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185644
+2026-04-27 16:51:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.261154
+2026-04-27 16:51:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291252
+2026-04-27 16:51:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.153759
+2026-04-27 16:51:32 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.186471
+2026-04-27 16:51:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.256151
+2026-04-27 16:51:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.29033
+2026-04-27 16:51:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.162668
+2026-04-27 16:51:33 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185181
+2026-04-27 16:51:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:0, gpuid:1
+load_graph_to_P_gpu_GAT 0
+pip_time0:0.252512
+2026-04-27 16:51:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:1, gpuid:1
+load_graph_to_P_gpu_GAT 1
+pip_time1:0.291109
+2026-04-27 16:51:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:2, gpuid:1
+load_graph_to_P_gpu_GAT 2
+pip_time2:0.152757
+2026-04-27 16:51:34 [home/liuyx/NeutronTask/toolkits/GAT_Double_Decouple_pipeline_tensor.hpp:662:operator()] INFO  - pipid:3, gpuid:1
+load_graph_to_P_gpu_GAT 3
+pip_time3:0.185979
+--------------------finish algorithm !
+all_epoch_time: 0.895027
+max train acc: 0
+max val acc: 0
+max test acc: 0
+exec_time=322.310480(s)
