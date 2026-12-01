@@ -244,6 +244,13 @@ int main(int argc, char **argv) {
     model.init_graph();
     model.init_nn();
     model.run();
+  } else if (graph->config->algorithm == std::string("GATTPTDpipelineMF")) {
+    graph->load_directed(graph->config->edge_file, graph->config->vertices);
+    graph->generate_backward_structure();
+    GCN_TP_TD_pipeline_mf_impl model(graph, iterations, true);
+    model.init_graph();
+    model.init_nn();
+    model.run();
   } else if (graph->config->algorithm == std::string("GCNTPTDpipelineTensor")) {
     graph->load_directed(graph->config->edge_file, graph->config->vertices);
     graph->generate_backward_structure();
